@@ -23,6 +23,7 @@ export default function Games() {
     { id: 4, title: 'Complete a Frase', screen: 'Complete', emoji: '✏️' },
     { id: 5, title: 'História Interativa', screen: 'InteractiveStory', emoji: '📖' },
     { id: 6, title: 'Desafio de Letras', screen: 'Letters', emoji: '🔤' },
+    { id: 7, title: 'Diverção com papelão', screen: 'CardboardFun', emoji: '📦' },
   ];
 
   return (

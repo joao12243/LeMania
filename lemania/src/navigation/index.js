@@ -12,6 +12,7 @@ import Ideas from '../screens/Ideas';
 import Study from '../screens/Study';
 import Settings from '../screens/Settings';
 import InteractiveStory from '../screens/InteractiveStory';
+import CardboardFun from '../screens/CardboardFun';
 
 
 const Stack = createStackNavigator();
@@ -30,6 +31,7 @@ export default function Routes() {
         <Stack.Screen name="Study" component={Study} />
         <Stack.Screen name="Settings" component={Settings} />
         <Stack.Screen name="InteractiveStory" component={InteractiveStory} />
+        <Stack.Screen name="CardboardFun" component={CardboardFun} />
       </Stack.Navigator>
     </NavigationContainer>
   );
