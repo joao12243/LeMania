@@ -1,22 +1,26 @@
-import React, { useState } from 'react';
+import React, { useContext, useState } from 'react';
 import {
   View,
   Text,
-  StyleSheet,
   Switch,
   ScrollView,
   TouchableOpacity,
 } from 'react-native';
 
 import styles from '../Styles/SettingsStyles';
+import { ParentalSettingsContext } from '../context/ParentalSettingsContext';
 
 export default function Settings() {
-  const [allowGames, setAllowGames] = useState(true);
-  const [allowSharpObjects, setAllowSharpObjects] = useState(false);
-  const [allowOutdoorActivities, setAllowOutdoorActivities] = useState(true);
-  const [ageRestriction, setAgeRestriction] = useState(6);
+  const {
+    allowSharpObjects,
+    setAllowSharpObjects,
+    ageRestriction,
+    setAgeRestriction,
+  } = useContext(ParentalSettingsContext);
 
-  // Controle por faixa etária
+  // 👇 VISUAIS (não funcionais por enquanto)
+  const [allowGames, setAllowGames] = useState(true);
+  const [allowOutdoorActivities, setAllowOutdoorActivities] = useState(true);
   const [age3to5, setAge3to5] = useState(true);
   const [age6to8, setAge6to8] = useState(true);
   const [age9to11, setAge9to11] = useState(true);
@@ -25,9 +29,6 @@ export default function Settings() {
   return (
     <ScrollView style={styles.container}>
       <Text style={styles.title}>Configurações dos Pais</Text>
-      <Text style={styles.subtitle}>
-        Controle o que seu filho pode acessar e praticar
-      </Text>
 
       {/* PERMISSÕES */}
       <View style={styles.section}>
@@ -38,6 +39,7 @@ export default function Settings() {
           <Switch value={allowGames} onValueChange={setAllowGames} />
         </View>
 
+        {/* 🔥 ÚNICA OPÇÃO FUNCIONAL */}
         <View style={styles.option}>
           <Text style={styles.optionText}>
             Permitir brincadeiras com objetos cortantes
@@ -59,99 +61,43 @@ export default function Settings() {
         </View>
       </View>
 
-      {/* RESTRIÇÃO POR IDADE */}
+      {/* IDADE */}
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Restrição por idade</Text>
+        <Text style={styles.sectionTitle}>Idade da criança</Text>
 
         <View style={styles.ageBox}>
-          <Text style={styles.ageLabel}>Idade mínima permitida:</Text>
+          <Text style={styles.ageLabel}>Idade atual:</Text>
           <Text style={styles.ageValue}>{ageRestriction} anos</Text>
         </View>
 
         <Text style={styles.ageHint}>
-          Os jogos e brincadeiras serão filtrados automaticamente de acordo
-          com essa idade.
+          Crianças de 3 a 8 anos não podem acessar jogos com objetos cortantes.
         </Text>
       </View>
 
-      {/* CONTROLE POR FAIXA ETÁRIA */}
+      {/* CONTROLE VISUAL */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Controle por idade</Text>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Jogos para 3 a 5 anos</Text>
-          <TouchableOpacity
-            style={[
-              styles.ageToggle,
-              age3to5 && styles.ageToggleActive,
-            ]}
-            onPress={() => setAge3to5(!age3to5)}
-          >
-            <Text style={styles.ageToggleText}>
-              {age3to5 ? 'Permitido' : 'Bloqueado'}
-            </Text>
-          </TouchableOpacity>
-        </View>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Jogos para 6 a 8 anos</Text>
-          <TouchableOpacity
-            style={[
-              styles.ageToggle,
-              age6to8 && styles.ageToggleActive,
-            ]}
-            onPress={() => setAge6to8(!age6to8)}
-          >
-            <Text style={styles.ageToggleText}>
-              {age6to8 ? 'Permitido' : 'Bloqueado'}
-            </Text>
-          </TouchableOpacity>
-        </View>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Jogos para 9 a 11 anos</Text>
-          <TouchableOpacity
-            style={[
-              styles.ageToggle,
-              age9to11 && styles.ageToggleActive,
-            ]}
-            onPress={() => setAge9to11(!age9to11)}
-          >
-            <Text style={styles.ageToggleText}>
-              {age9to11 ? 'Permitido' : 'Bloqueado'}
-            </Text>
-          </TouchableOpacity>
-        </View>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Jogos para 12 a 13 anos</Text>
-          <TouchableOpacity
-            style={[
-              styles.ageToggle,
-              age12to13 && styles.ageToggleActive,
-            ]}
-            onPress={() => setAge12to13(!age12to13)}
-          >
-            <Text style={styles.ageToggleText}>
-              {age12to13 ? 'Permitido' : 'Bloqueado'}
-            </Text>
-          </TouchableOpacity>
-        </View>
-      </View>
-
-      {/* SEGURANÇA */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Segurança</Text>
-
-        <Text style={styles.securityText}>
-          ✔ Conteúdos perigosos serão ocultados{'\n'}
-          ✔ Jogos com risco físico serão bloqueados{'\n'}
-          ✔ Brincadeiras serão filtradas por faixa etária
-        </Text>
+        {[ 
+          ['Jogos para 3 a 5 anos', age3to5, setAge3to5],
+          ['Jogos para 6 a 8 anos', age6to8, setAge6to8],
+          ['Jogos para 9 a 11 anos', age9to11, setAge9to11],
+          ['Jogos para 12 a 13 anos', age12to13, setAge12to13],
+        ].map(([label, value, setValue]) => (
+          <View key={label} style={styles.option}>
+            <Text style={styles.optionText}>{label}</Text>
+            <TouchableOpacity
+              style={[styles.ageToggle, value && styles.ageToggleActive]}
+              onPress={() => setValue(!value)}
+            >
+              <Text style={styles.ageToggleText}>
+                {value ? 'Permitido' : 'Bloqueado'}
+              </Text>
+            </TouchableOpacity>
+          </View>
+        ))}
       </View>
     </ScrollView>
   );
 }
-
-
-  
