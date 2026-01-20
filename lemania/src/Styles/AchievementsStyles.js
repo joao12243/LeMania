@@ -62,4 +62,38 @@ export default StyleSheet.create({
     color: '#444',
     lineHeight: 22,
   },
+
+  achievementEmoji: {
+  fontSize: 32,
+  marginRight: 12,
+},
+
+achievementContent: {
+  flex: 1,
+},
+
+achievementStatus: {
+  marginTop: 6,
+  fontSize: 12,
+  fontWeight: 'bold',
+  color: '#555',
+},
+
+achievementCompleted: {
+  borderLeftWidth: 4,
+  borderLeftColor: '#4CAF50',
+  backgroundColor: '#F0FFF4',
+},
+
+progressBox: {
+  backgroundColor: '#F5F5F5',
+  padding: 12,
+  borderRadius: 10,
+},
+
+progressText: {
+  fontSize: 14,
+  marginBottom: 6,
+},
+
 });

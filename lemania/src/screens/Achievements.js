@@ -3,83 +3,86 @@ import { View, Text, ScrollView } from 'react-native';
 
 import styles from '../Styles/AchievementsStyles';
 
+function AchievementCard({ emoji, title, description, completed }) {
+  return (
+    <View
+      style={[
+        styles.achievement,
+        completed && styles.achievementCompleted,
+      ]}
+    >
+      <Text style={styles.achievementEmoji}>{emoji}</Text>
+
+      <View style={styles.achievementContent}>
+        <Text style={styles.achievementTitle}>{title}</Text>
+        <Text style={styles.achievementDesc}>{description}</Text>
+
+        <Text style={styles.achievementStatus}>
+          {completed ? '✅ Conquistado' : '⏳ Em progresso'}
+        </Text>
+      </View>
+    </View>
+  );
+}
+
 export default function Achievements() {
   return (
     <ScrollView style={styles.container}>
-      <Text style={styles.title}>Conquistas </Text>
+      <Text style={styles.title}>🏆 Conquistas</Text>
       <Text style={styles.subtitle}>
-        Veja tudo que a criança já conquistou
+        Veja tudo que a criança já conquistou até agora
       </Text>
 
-      {/* BLOCO: LEITURA */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Leitura</Text>
-
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Primeiro livro lido</Text>
-          <Text style={styles.achievementDesc}>
-            Conquistado ao finalizar a primeira leitura completa.
-          </Text>
-        </View>
-
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Leitor frequente</Text>
-          <Text style={styles.achievementDesc}>
-            Leu por 5 dias seguidos.
-          </Text>
-        </View>
-      </View>
+      
 
       {/* JOGOS */}
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Jogos</Text>
+        <Text style={styles.sectionTitle}>🎮 Jogos</Text>
 
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Mestre do Caça-Palavras</Text>
-          <Text style={styles.achievementDesc}>
-            Chegou ao nível 10 no jogo de palavras.
-          </Text>
-        </View>
+        <AchievementCard
+          emoji="🧩"
+          title="Mestre do Caça-Palavras"
+          description="Chegue ao nível 10 no jogo de palavras."
+          completed
+        />
 
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Explorador de Jogos</Text>
-          <Text style={styles.achievementDesc}>
-            Jogou 3 jogos diferentes.
-          </Text>
-        </View>
+        <AchievementCard
+          emoji="🌍"
+          title="Explorador de Jogos"
+          description="Jogue 3 jogos diferentes."
+          completed
+        />
       </View>
 
       {/* BRINCADEIRAS */}
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Brincadeiras</Text>
+        <Text style={styles.sectionTitle}>🎨 Brincadeiras</Text>
 
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Criativo em ação</Text>
-          <Text style={styles.achievementDesc}>
-            Participou de 5 atividades criativas.
-          </Text>
-        </View>
+        <AchievementCard
+          emoji="✨"
+          title="Criativo em ação"
+          description="Participe de 5 atividades criativas."
+          completed
+        />
 
-        <View style={styles.achievement}>
-          <Text style={styles.achievementTitle}>Brincando em família</Text>
-          <Text style={styles.achievementDesc}>
-            Fez 3 atividades com a família.
-          </Text>
-        </View>
+        <AchievementCard
+          emoji="👨‍👩‍👧"
+          title="Brincando em família"
+          description="Faça 3 atividades com a família."
+          completed={false}
+        />
       </View>
 
-      {/* TEMPO DE USO */}
+      {/* PROGRESSO */}
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Progresso geral</Text>
+        <Text style={styles.sectionTitle}>📊 Progresso geral</Text>
 
-        <Text style={styles.infoText}>
-          ✔ 12 horas de atividades no app{'\n'}
-          ✔ 8 jogos completados{'\n'}
-          ✔ 6 leituras finalizadas
-        </Text>
+        <View style={styles.progressBox}>
+          <Text style={styles.progressText}>⏱ 12 horas no app</Text>
+          <Text style={styles.progressText}>🎮 8 jogos completados</Text>
+          <Text style={styles.progressText}></Text>
+        </View>
       </View>
     </ScrollView>
   );
 }
-
-
