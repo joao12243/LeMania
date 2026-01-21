@@ -8,14 +8,14 @@ import {
 } from 'react-native';
 import styles from '../Styles/WordSearchStyles';
 
-/* 🔹 Banco de palavras */
+/*Banco de palavras */
 const WORD_BANK = [
   'CASA', 'BOLA', 'LIVRO', 'ESCOLA', 'AMIGO', 'SOL',
   'LUA', 'FLOR', 'GATO', 'SAPO', 'PEIXE', 'MAR',
   'ARVORE', 'CARRO', 'TREM'
 ];
 
-/* 🔹 Palavras do dia */
+/* Palavras do dia */
 function getWordsOfTheDay(allWords, amount = 3) {
   const today = new Date().toDateString();
   let seed = 0;
@@ -33,7 +33,7 @@ function getWordsOfTheDay(allWords, amount = 3) {
 
 const WORDS = getWordsOfTheDay(WORD_BANK, 3);
 
-/* 🔹 Grid helpers */
+/* Grid helpers */
 function createEmptyGrid(size) {
   return Array(size)
     .fill(null)
@@ -103,7 +103,7 @@ export default function WordSearch() {
   const [foundWords, setFoundWords] = useState([]);
   const [highlightedCells, setHighlightedCells] = useState([]);
 
-  /* 🔹 animação */
+  /* animação */
   const scaleAnim = useRef(new Animated.Value(1)).current;
 
   function playAnimation() {
@@ -155,7 +155,7 @@ export default function WordSearch() {
         Caça-Palavras
       </Animated.Text>
 
-      {/* 🔹 LETRAS SELECIONADAS */}
+      {/* LETRAS SELECIONADAS */}
       <View style={styles.selectionBox}>
         <Text style={styles.selectionLabel}>Você está formando:</Text>
         <Text style={styles.selectionWord}>

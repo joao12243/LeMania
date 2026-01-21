@@ -30,7 +30,7 @@ export default function Settings() {
     <ScrollView style={styles.container}>
       <Text style={styles.title}>Configurações dos Pais</Text>
 
-      {/* PERMISSÕES */}
+      
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Permissões</Text>
 
@@ -39,7 +39,7 @@ export default function Settings() {
           <Switch value={allowGames} onValueChange={setAllowGames} />
         </View>
 
-        {/* 🔥 ÚNICA OPÇÃO FUNCIONAL */}
+        
         <View style={styles.option}>
           <Text style={styles.optionText}>
             Permitir brincadeiras com objetos cortantes
@@ -61,7 +61,7 @@ export default function Settings() {
         </View>
       </View>
 
-      {/* IDADE */}
+      
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Idade da criança</Text>
 
@@ -75,7 +75,7 @@ export default function Settings() {
         </Text>
       </View>
 
-      {/* CONTROLE VISUAL */}
+      
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Controle por idade</Text>
 

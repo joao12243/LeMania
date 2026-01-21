@@ -23,13 +23,7 @@ export default function Games() {
     { id: 3, title: 'Memória', screen: 'Memory', emoji: '🧠' },
     { id: 4, title: 'Complete a Frase', screen: 'Complete', emoji: '✏️' },
     { id: 5, title: 'História Interativa', screen: 'InteractiveStory', emoji: '📖' },
-    {
-      id: 6,
-      title: 'Diversão com Papelão',
-      screen: 'CardboardFun',
-      emoji: '📦',
-      requiresSharpObject: true,
-    },
+    { id: 6, title: 'Diversão com Papelão', screen: 'CardboardFun', emoji: '📦', requiresSharpObject: true, },
   ];
 
   function handleGamePress(game) {
