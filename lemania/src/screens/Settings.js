@@ -18,7 +18,7 @@ export default function Settings() {
     setAgeRestriction,
   } = useContext(ParentalSettingsContext);
 
-  // 👇 VISUAIS (não funcionais por enquanto)
+  // VISUAIS (não funcionais por enquanto)
   const [allowGames, setAllowGames] = useState(true);
   const [allowOutdoorActivities, setAllowOutdoorActivities] = useState(true);
   const [age3to5, setAge3to5] = useState(true);

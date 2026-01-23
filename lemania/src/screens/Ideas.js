@@ -30,22 +30,7 @@ export default function Ideas() {
         </Text>
       </View>
 
-      {/* COM AMIGOS */}
-      <Text style={styles.sectionTitle}>Com amigos</Text>
-
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>Teatro da leitura</Text>
-        <Text style={styles.cardText}>
-          Cada criança interpreta um personagem da história.
-        </Text>
-      </View>
-
-      <View style={styles.card}>
-        <Text style={styles.cardTitle}>Quiz divertido</Text>
-        <Text style={styles.cardText}>
-          Criar perguntas sobre a história lida.
-        </Text>
-      </View>
+      
 
       {/* COM FAMÍLIA */}
       <Text style={styles.sectionTitle}>Com família</Text>
