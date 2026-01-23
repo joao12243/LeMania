@@ -2,7 +2,6 @@ import React from 'react';
 import {
   View,
   Text,
-  StyleSheet,
   Image,
   ScrollView,
 } from 'react-native';
@@ -32,45 +31,59 @@ export default function History() {
   ];
 
   return (
-    <ScrollView style={styles.container}>
-      <Text style={styles.title}>Histórico da Criança</Text>
+    <View style={{ flex: 1, backgroundColor: '#f7debfff' }}>
+    <ScrollView contentContainerStyle={styles.container}>
+      
+      <Text style={styles.title}>Desempenho da Criança 📊</Text>
+
+      {/* TEMPO DE JOGO */}
+      <View style={styles.highlightCard}>
+        <Text style={styles.highlightTitle}>Tempo de jogo na semana</Text>
+        <Text style={styles.timeText}>3h e 40min</Text>
+        <Text style={styles.highlightSub}>Tempo equilibrado e saudável 👏</Text>
+      </View>
 
       {/* JOGOS */}
-      <Text style={styles.sectionTitle}>Jogos jogados</Text>
+      <Text style={styles.sectionTitle}>Jogos que mais contribuíram 🎮</Text>
 
       {gamesHistory.map((game) => (
-        <View key={game.id} style={styles.gameRow}>
+        <View key={game.id} style={styles.gameCard}>
           <Image source={{ uri: game.image }} style={styles.gameImage} />
 
           <View style={{ flex: 1 }}>
             <Text style={styles.gameName}>{game.name}</Text>
             <Text style={styles.gameLevel}>Nível alcançado: {game.level}</Text>
+
+            <View style={styles.levelBarBackground}>
+              <View style={[styles.levelBarFill, { width: `${game.level * 15}%` }]} />
+            </View>
           </View>
         </View>
       ))}
 
-      {/* TEMPO */}
-      <View style={styles.card}>
-        <Text style={styles.sectionTitle}>Tempo de jogo na semana</Text>
-        <Text style={styles.timeText}>3h e 40min</Text>
-      </View>
-
       {/* APRENDIZADO */}
       <View style={styles.card}>
-        <Text style={styles.sectionTitle}>Aprendizado</Text>
+        <Text style={styles.sectionTitle}>Evolução de Aprendizado 📚</Text>
 
-        <View style={styles.progressRow}>
-          <Text style={styles.progressLabel}>Leitura</Text>
-          <Text style={styles.progressValue}>75%</Text>
-        </View>
-
-        <View style={styles.progressRow}>
-          <Text style={styles.progressLabel}>Escrita</Text>
-          <Text style={styles.progressValue}>60%</Text>
-        </View>
+        {renderProgress('Leitura', 75)}
+        {renderProgress('Escrita', 60)}
       </View>
+
     </ScrollView>
+    </View>
   );
 }
 
-
+function renderProgress(label, value) {
+  return (
+    <View style={{ marginTop: 14 }}>
+      <View style={styles.progressRow}>
+        <Text style={styles.progressLabel}>{label}</Text>
+        <Text style={styles.progressValue}>{value}%</Text>
+      </View>
+      <View style={styles.progressBarBackground}>
+        <View style={[styles.progressBarFill, { width: `${value}%` }]} />
+      </View>
+    </View>
+  );
+}

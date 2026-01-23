@@ -6,6 +6,25 @@ export default StyleSheet.create({
     backgroundColor: '#f7debfff',
     padding: 16,
   },
+  
+
+  animalCircle: {
+  width: 70,
+  height: 70,
+  borderRadius: 35,
+  backgroundColor: '#FFF',
+  justifyContent: 'center',
+  alignItems: 'center',
+  marginBottom: 8,
+  elevation: 4,
+  shadowColor: '#000',
+  shadowOpacity: 0.15,
+  shadowRadius: 4,
+},
+
+animal: {
+  fontSize: 38,
+},
 
   /* BARRA DE MOEDAS */
 
@@ -56,13 +75,13 @@ export default StyleSheet.create({
   card: {
     width: '48%',
     height: 140,
-    backgroundColor: '#FFFFFF',
+    backgroundColor: '#ffffff3f',
     borderRadius: 16,
     marginBottom: 16,
     justifyContent: 'center',
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#FED7AA',
+    borderColor: '#fd8903',
   },
 
   emoji: {
@@ -76,4 +95,11 @@ export default StyleSheet.create({
     color: '#444',
     textAlign: 'center',
   },
+
+  timeLeft: {
+  textAlign: 'center',
+  marginBottom: 10,
+  fontWeight: 'bold',
+  color: '#F97316',
+},
 });

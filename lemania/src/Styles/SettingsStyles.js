@@ -2,102 +2,110 @@ import { StyleSheet } from 'react-native';
 
 export default StyleSheet.create({
   container: {
-    flex: 1,
-    backgroundColor: '#f7debfff',
-    padding: 16,
-  },
+  flex: 1,
+  backgroundColor: '#f7debfff',
+  padding: 16,
+},
 
-  title: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: '#F97316',
-    textAlign: 'center',
-    marginBottom: 6,
-  },
+title: {
+  fontSize: 24,
+  fontWeight: 'bold',
+  textAlign: 'center',
+  marginBottom: 20,
+},
 
-  subtitle: {
-    fontSize: 14,
-    color: '#666',
-    textAlign: 'center',
-    marginBottom: 20,
-  },
+section: {
+  backgroundColor: '#FFFFFF',
+  marginBottom: 20,
+  padding: 15,
+  borderRadius: 16,
+  shadowColor: '#000',
+  shadowOpacity: 0.08,
+  shadowRadius: 8,
+  elevation: 3,
+},
 
-  section: {
-    backgroundColor: '#FFFFFF',
-    borderRadius: 16,
-    padding: 16,
-    marginBottom: 16,
-    borderWidth: 1,
-    borderColor: '#FED7AA',
-  },
+sectionTitle: {
+  fontSize: 18,
+  fontWeight: 'bold',
+  marginBottom: 12,
+  color: '#333',
+},
 
-  sectionTitle: {
-    fontSize: 18,
-    fontWeight: 'bold',
-    color: '#F97316',
-    marginBottom: 12,
-  },
+option: {
+  flexDirection: 'row',
+  justifyContent: 'space-between',
+  alignItems: 'center',
+  marginBottom: 12,
+},
 
-  option: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 14,
-  },
+optionText: {
+  fontSize: 14,
+  color: '#333',
+},
 
-  optionText: {
-    fontSize: 15,
-    color: '#333',
-    width: 220,
-  },
+optionValue: {
+  fontWeight: 'bold',
+  color: '#F97316',
+},
 
-  ageBox: {
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
-    marginBottom: 8,
-  },
+selector: {
+  backgroundColor: '#E3E8FF',
+  paddingVertical: 6,
+  paddingHorizontal: 12,
+  borderRadius: 8,
+},
 
-  ageLabel: {
-    fontSize: 15,
-    color: '#333',
-  },
+selectorText: {
+  fontWeight: 'bold',
+},
 
-  ageValue: {
-    fontSize: 18,
-    fontWeight: 'bold',
-    color: '#F97316',
-  },
+ageBox: {
+  flexDirection: 'row',
+  justifyContent: 'space-between',
+  marginBottom: 10,
+},
 
-  ageHint: {
-    fontSize: 13,
-    color: '#777',
-    marginTop: 4,
-  },
+ageLabel: {
+  fontSize: 14,
+},
 
-  securityText: {
-    fontSize: 14,
-    color: '#444',
-    lineHeight: 22,
-  },
+ageValue: {
+  fontWeight: 'bold',
+  fontSize: 16,
+},
 
-  // ESTILOS NOVOS
-  ageToggle: {
-    paddingHorizontal: 12,
-    paddingVertical: 6,
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: '#F97316',
-    backgroundColor: '#FFF',
-  },
+ageHint: {
+  fontSize: 12,
+  color: '#666',
+},
 
-  ageToggleActive: {
-    backgroundColor: '#FFE5D0',
-  },
+reportCard: {
+  backgroundColor: '#F5F7FF',
+  padding: 12,
+  borderRadius: 12,
+  marginBottom: 8,
+},
 
-  ageToggleText: {
-    color: '#F97316',
-    fontSize: 13,
-    fontWeight: 'bold',
-  },
+reportTitle: {
+  fontWeight: 'bold',
+  fontSize: 14,
+},
+
+reportValue: {
+  color: '#555',
+},
+
+input: {
+  backgroundColor: '#FFF',
+  borderWidth: 1,
+  borderColor: '#FED7AA',
+  borderRadius: 10,
+  padding: 8,
+  width: 80,
+  textAlign: 'center',
+  fontWeight: 'bold',
+  color: '#F97316',
+},
+
 });

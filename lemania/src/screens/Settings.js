@@ -1,4 +1,4 @@
-import React, { useContext, useState } from 'react';
+import React, { useContext } from 'react';
 import {
   View,
   Text,
@@ -6,31 +6,35 @@ import {
   ScrollView,
   TouchableOpacity,
 } from 'react-native';
+import { TextInput } from 'react-native';
 
 import styles from '../Styles/SettingsStyles';
 import { ParentalSettingsContext } from '../context/ParentalSettingsContext';
 
 export default function Settings() {
   const {
-    allowSharpObjects,
-    setAllowSharpObjects,
+    allowGames, setAllowGames,
+    allowSharpObjects, setAllowSharpObjects,
     ageRestriction,
-    setAgeRestriction,
+    dailyLimit, setDailyLimit,
+    bedtimeMode, setBedtimeMode,
+    voiceEnabled, setVoiceEnabled,
+    calmMode, setCalmMode,
+    educationalMode, setEducationalMode,
+    difficulty, setDifficulty,
+
+    //  CONTROLE DE TEMPO GLOBAL
+    timeUsedToday, setTimeUsedToday,
+    blockedToday, setBlockedToday,
+
   } = useContext(ParentalSettingsContext);
 
-  // VISUAIS (não funcionais por enquanto)
-  const [allowGames, setAllowGames] = useState(true);
-  const [allowOutdoorActivities, setAllowOutdoorActivities] = useState(true);
-  const [age3to5, setAge3to5] = useState(true);
-  const [age6to8, setAge6to8] = useState(true);
-  const [age9to11, setAge9to11] = useState(true);
-  const [age12to13, setAge12to13] = useState(true);
+  const difficulties = ['Fácil', 'Médio', 'Difícil'];
 
   return (
-    <ScrollView style={styles.container}>
+    <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
       <Text style={styles.title}>Configurações dos Pais</Text>
 
-      
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Permissões</Text>
 
@@ -39,64 +43,77 @@ export default function Settings() {
           <Switch value={allowGames} onValueChange={setAllowGames} />
         </View>
 
-        
         <View style={styles.option}>
-          <Text style={styles.optionText}>
-            Permitir brincadeiras com objetos cortantes
-          </Text>
-          <Switch
-            value={allowSharpObjects}
-            onValueChange={setAllowSharpObjects}
-          />
+          <Text style={styles.optionText}>Objetos cortantes</Text>
+          <Switch value={allowSharpObjects} onValueChange={setAllowSharpObjects} />
         </View>
 
         <View style={styles.option}>
-          <Text style={styles.optionText}>
-            Permitir brincadeiras ao ar livre
-          </Text>
-          <Switch
-            value={allowOutdoorActivities}
-            onValueChange={setAllowOutdoorActivities}
-          />
+          <Text style={styles.optionText}>Modo Educacional</Text>
+          <Switch value={educationalMode} onValueChange={setEducationalMode} />
         </View>
       </View>
 
-      
       <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Idade da criança</Text>
+        <Text style={styles.sectionTitle}>Tempo de Uso</Text>
 
+        <View style={styles.option}>
+          <Text style={styles.optionText}>Limite diário (minutos)</Text>
+
+          <TextInput
+            style={styles.input}
+            keyboardType="numeric"
+            value={String(dailyLimit)}
+            onChangeText={(text) => {
+              const value = parseInt(text) || 0;
+              setDailyLimit(value);
+
+              //  AO MUDAR O LIMITE, LIBERA OS JOGOS DE NOVO
+              setTimeUsedToday(0);
+              setBlockedToday(false);
+            }}
+            placeholder="Ex: 60"
+          />
+        </View>
+
+        <View style={styles.option}>
+          <Text style={styles.optionText}>Modo Hora de Dormir</Text>
+          <Switch value={bedtimeMode} onValueChange={setBedtimeMode} />
+        </View>
+      </View>
+
+      <View style={styles.section}>
+        <Text style={styles.sectionTitle}>Aprendizado</Text>
+
+        <View style={styles.option}>
+          <Text style={styles.optionText}>Leitura em voz alta</Text>
+          <Switch value={voiceEnabled} onValueChange={setVoiceEnabled} />
+        </View>
+
+        <View style={styles.option}>
+          <Text style={styles.optionText}>Modo Calmo</Text>
+          <Switch value={calmMode} onValueChange={setCalmMode} />
+        </View>
+
+        <View style={styles.option}>
+          <Text style={styles.optionText}>Dificuldade</Text>
+          <TouchableOpacity
+            style={styles.selector}
+            onPress={() => {
+              const index = difficulties.indexOf(difficulty);
+              setDifficulty(difficulties[(index + 1) % difficulties.length]);
+            }}
+          >
+            <Text style={styles.selectorText}>{difficulty}</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+
+      <View style={styles.section}>
+        <Text style={styles.sectionTitle}>Idade da Criança</Text>
         <View style={styles.ageBox}>
-          <Text style={styles.ageLabel}>Idade atual:</Text>
           <Text style={styles.ageValue}>{ageRestriction} anos</Text>
         </View>
-
-        <Text style={styles.ageHint}>
-          Crianças de 3 a 8 anos não podem acessar jogos com objetos cortantes.
-        </Text>
-      </View>
-
-      
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Controle por idade</Text>
-
-        {[ 
-          ['Jogos para 3 a 5 anos', age3to5, setAge3to5],
-          ['Jogos para 6 a 8 anos', age6to8, setAge6to8],
-          ['Jogos para 9 a 11 anos', age9to11, setAge9to11],
-          ['Jogos para 12 a 13 anos', age12to13, setAge12to13],
-        ].map(([label, value, setValue]) => (
-          <View key={label} style={styles.option}>
-            <Text style={styles.optionText}>{label}</Text>
-            <TouchableOpacity
-              style={[styles.ageToggle, value && styles.ageToggleActive]}
-              onPress={() => setValue(!value)}
-            >
-              <Text style={styles.ageToggleText}>
-                {value ? 'Permitido' : 'Bloqueado'}
-              </Text>
-            </TouchableOpacity>
-          </View>
-        ))}
       </View>
     </ScrollView>
   );

@@ -14,6 +14,7 @@ export default function AccountTools() {
   ];
 
   return (
+    <View style={{ flex: 1, backgroundColor: '#f7debfff' }}>
     <ScrollView
   style={styles.container}
   contentContainerStyle={styles.content}
@@ -70,5 +71,6 @@ export default function AccountTools() {
       ))}
 
     </ScrollView>
+    </View>
   );
 }

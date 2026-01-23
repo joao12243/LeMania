@@ -81,7 +81,7 @@ achievementStatus: {
 
 achievementCompleted: {
   borderLeftWidth: 4,
-  borderLeftColor: '#4CAF50',
+  borderLeftColor: '#F97316',
   backgroundColor: '#F0FFF4',
 },
 

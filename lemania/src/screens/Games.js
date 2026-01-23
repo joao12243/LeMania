@@ -1,41 +1,50 @@
 import React, { useContext } from 'react';
-import {
-  View,
-  Text,
-  TouchableOpacity,
-  Alert,
-} from 'react-native';
+import { View, Text, TouchableOpacity, Alert } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-
 import styles from '../Styles/GamesStyles';
 import { ParentalSettingsContext } from '../context/ParentalSettingsContext';
 
 export default function Games() {
   const navigation = useNavigation();
-  const { allowSharpObjects, ageRestriction } = useContext(ParentalSettingsContext);
 
-  const coins = 120;
-  const gems = 8;
+  const {
+    allowSharpObjects,
+    ageRestriction,
+    allowGames,
+    educationalMode,
+    dailyLimit,
+    timeUsedToday,
+    remainingSeconds,
+    setRemainingSeconds,
+    setTimerRunning,
+  } = useContext(ParentalSettingsContext);
 
   const games = [
-    { id: 1, title: 'Caça-Palavras', screen: 'WordSearch', emoji: '🔎' },
-    { id: 2, title: 'Quiz', screen: 'Quiz', emoji: '❓' },
-    { id: 3, title: 'Memória', screen: 'Memory', emoji: '🧠' },
-    { id: 4, title: 'Complete a Frase', screen: 'Complete', emoji: '✏️' },
-    { id: 5, title: 'História Interativa', screen: 'InteractiveStory', emoji: '📖' },
-    { id: 6, title: 'Diversão com Papelão', screen: 'CardboardFun', emoji: '📦', requiresSharpObject: true, },
+    { id: 1, title: 'Caça-Palavras', screen: 'WordSearch', animal: '🦉', educational: true },
+    { id: 2, title: 'Quiz', screen: 'Quiz', animal: '🐵', educational: true },
+    { id: 3, title: 'Memória', screen: 'Memory', animal: '🐘', educational: true },
+    { id: 4, title: 'Complete a Frase', screen: 'Complete', animal: '🦜', educational: true },
+    { id: 5, title: 'História Interativa', screen: 'InteractiveStory', animal: '🦄', educational: true },
+    { id: 6, title: 'Diversão com Papelão', screen: 'CardboardFun', animal: '🦫', requiresSharpObject: true, educational: false },
   ];
 
+  const visibleGames = educationalMode ? games.filter(g => g.educational) : games;
+
   function handleGamePress(game) {
-    if (
-      game.requiresSharpObject &&
-      ageRestriction <= 8 &&
-      !allowSharpObjects
-    ) {
-      Alert.alert(
-        'Acesso bloqueado 🚫',
-        'Este jogo envolve objetos cortantes e não é permitido para crianças de 3 a 8 anos.'
-      );
+    if (!allowGames) {
+      Alert.alert('Bloqueado 🚫', 'Os jogos foram desativados pelos pais.');
+      return;
+    }
+
+    //  se não tiver cronômetro rodando, inicia
+    if (remainingSeconds <= 0) {
+      setRemainingSeconds(dailyLimit * 0);
+    }
+
+    setTimerRunning(true);
+
+    if (game.requiresSharpObject && ageRestriction <= 8 && !allowSharpObjects) {
+      Alert.alert('Acesso bloqueado 🚫', 'Este jogo não é permitido para essa idade.');
       return;
     }
 
@@ -44,21 +53,14 @@ export default function Games() {
 
   return (
     <View style={styles.container}>
-      <View style={styles.wallet}>
-        <Text>💰 {coins} moedas</Text>
-        <Text>💎 {gems} gemas</Text>
-      </View>
-
       <Text style={styles.title}>Escolha um jogo</Text>
-
+      
       <View style={styles.grid}>
-        {games.map((game) => (
-          <TouchableOpacity
-            key={game.id}
-            style={styles.card}
-            onPress={() => handleGamePress(game)}
-          >
-            <Text style={styles.emoji}>{game.emoji}</Text>
+        {visibleGames.map((game) => (
+          <TouchableOpacity key={game.id} style={styles.card} onPress={() => handleGamePress(game)}>
+            <View style={styles.animalCircle}>
+              <Text style={styles.animal}>{game.animal}</Text>
+            </View>
             <Text style={styles.cardTitle}>{game.title}</Text>
           </TouchableOpacity>
         ))}
