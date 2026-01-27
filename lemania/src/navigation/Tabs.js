@@ -16,16 +16,16 @@ export default function Tabs() {
     initialRouteName="Jogos"
       screenOptions={{
         swipeEnabled: false,
-        tabBarActiveTintColor: '#F97316',
-        tabBarInactiveTintColor: '#555',
-        tabBarIndicatorStyle: { backgroundColor: '#F97316' },
-        tabBarStyle: { backgroundColor: '#f7debfff' },
+        tabBarActiveTintColor: '#f1b926',
+        tabBarInactiveTintColor: '#ffffff',
+        tabBarIndicatorStyle: { backgroundColor: '#f1b926' },
+        tabBarStyle: { backgroundColor: '#395845' },
         tabBarLabelStyle: { fontWeight: 'bold' },
       }}
     >
       <Tab.Screen name="Conta" component={Account} />
       <Tab.Screen name="Jogos" component={Games} />
-      <Tab.Screen name="Conquistas" component={Achievements} />
+      <Tab.Screen name="Conquista" component={Achievements} />
       <Tab.Screen name="Menu" component= {Menu} />
     </Tab.Navigator>
   );

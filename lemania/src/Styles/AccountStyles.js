@@ -33,13 +33,13 @@ export default StyleSheet.create({
   },
 
   primaryButton: {
-    backgroundColor: '#FB923C',
+    backgroundColor: '#465b42',
     height: 52,
     borderRadius: 12,
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 16,
-    marginTop: 8,
+    marginTop: 10,
   },
   primaryText: {
     color: '#fff',
@@ -48,15 +48,16 @@ export default StyleSheet.create({
   },
 
   secondaryButton: {
-    borderWidth: 2,
-    borderColor: '#FB923C',
-    height: 52,
-    borderRadius: 12,
+   backgroundColor: '#465b42',
+    height: 30,
+    borderRadius: 16,
     justifyContent: 'center',
     alignItems: 'center',
+    marginBottom: 16,
+    marginTop: 40,
   },
   secondaryText: {
-    color: '#FB923C',
+    color: '#fff',
     fontSize: 16,
     fontWeight: 'bold',
   },

@@ -15,12 +15,12 @@ export default function Home() {
 
   return (
     <ImageBackground
-      source={require('../assets/Images/home-bg.jpg')}
+      source={require('../assets/Images/TelaInicial.jpeg')}
       style={styles.background}
       resizeMode="cover"
     >
       <View style={styles.overlay}>
-        <Text style={styles.title}>LêMania</Text>
+        <Text style={styles.title}></Text>
 
         <Text style={styles.subtitle}></Text>
 
