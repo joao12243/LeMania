@@ -39,7 +39,7 @@ export default StyleSheet.create({
     borderRadius: 16,
     padding: 16,
     marginBottom: 16,
-    borderWidth: 2,
+    borderWidth: 1,
     borderColor: '#899b70',
   },
 

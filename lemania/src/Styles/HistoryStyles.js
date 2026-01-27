@@ -8,106 +8,120 @@ export default StyleSheet.create({
   },
 
   title: {
+    width: '90%',
+    height: 40,
+    alignSelf: 'center',
+    borderRadius: 12,
+    backgroundColor: 'rgba(70, 91, 66, 0.85)',
     fontSize: 24,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ffffff',
     textAlign: 'center',
     marginBottom: 20,
+    marginTop: 20,
   },
 
   sectionTitle: {
-    fontSize: 18,
+    fontSize: 20,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#524b3b',
     marginBottom: 12,
     marginTop: 10,
   },
 
   /* CARD DE DESTAQUE */
   highlightCard: {
-    backgroundColor: '#F97316',
-    borderRadius: 20,
-    padding: 18,
-    marginBottom: 18,
-    shadowColor: '#000',
-    shadowOpacity: 0.2,
-    shadowRadius: 6,
-    elevation: 6,
-  },
+  backgroundColor: '#FFFFFF',
+  borderRadius: 18,
+  borderWidth: 1,
+  overflow: 'hidden', //  ESSENCIAL pro topo colorido encaixar
+  marginBottom: 18,
+  paddingBottom: 14,
+  elevation: 3,
+  
+},
+
 
   highlightTitle: {
-    color: '#fff',
-    fontSize: 16,
+    color: '#524b3b',
+    fontSize: 20,
+    fontWeight: 'bold',
+    marginBottom: 10,
   },
 
-  highlightSub: {
-    color: '#fff',
-    marginTop: 4,
-    fontSize: 13,
-  },
 
   timeText: {
+    marginBottom: 20,
+    textAlign: 'center',
     fontSize: 28,
     fontWeight: 'bold',
-    color: '#fff',
+    color: '#465b42',
     marginTop: 6,
   },
 
   /* JOGOS */
+  
   gameCard: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    backgroundColor: '#FFFFFF',
-    borderRadius: 16,
-    padding: 14,
-    marginBottom: 12,
-    shadowColor: '#000',
-    shadowOpacity: 0.1,
-    shadowRadius: 5,
-    elevation: 3,
-  },
+  backgroundColor: '#FFFFFF',
+  borderRadius: 18,
+  borderWidth: 1,
+  overflow: 'hidden', //  importante pro topo colorido encaixar
+  marginBottom: 18,
+  elevation: 3,
+},
 
-  gameImage: {
-    width: 56,
-    height: 56,
-    marginRight: 14,
-  },
+gameBody: {
+  maxHeight: 180,   // define a área do scroll
+  paddingHorizontal: 14,
+  paddingTop: 10,
+},
 
-  gameName: {
-    fontSize: 16,
-    fontWeight: 'bold',
-    color: '#444',
-  },
+gameScroll: {
+  flexGrow: 0,
+},
 
-  gameLevel: {
-    fontSize: 13,
-    color: '#777',
-    marginBottom: 6,
-  },
+/*  CABEÇALHO COLORIDO IGUAL AO TIME CARD */
+gameHeader: {
+  backgroundColor: '#a5d2d3',
+  paddingVertical: 10,
+  alignItems: 'center',
+  borderTopLeftRadius: 18,
+  borderTopRightRadius: 18,
+},
 
-  levelBarBackground: {
-    height: 6,
-    backgroundColor: '#FFE7D1',
-    borderRadius: 10,
-  },
+gameTitle: {
+  marginBottom: 10.5,
+  color: '#524b3b',
+  fontSize: 25,
+  fontWeight: 'bold',
+},
 
-  levelBarFill: {
-    height: 6,
-    backgroundColor: '#F97316',
-    borderRadius: 10,
-  },
+/*  ÁREA QUE ROLA */
+
+
+gameTitleSub: {
+  fontSize: 17,
+  fontWeight: 'bold',
+  color: '#524b3b',
+  marginTop: 8,
+},
+
+gameText: {
+  fontSize: 14,
+  color: '#524b3b',
+  marginBottom: 6,
+},
 
   /* APRENDIZADO */
   card: {
-    backgroundColor: '#FFFFFF',
-    borderRadius: 18,
-    padding: 16,
-    marginTop: 16,
-    shadowColor: '#000',
-    shadowOpacity: 0.1,
-    shadowRadius: 5,
-    elevation: 3,
-  },
+  backgroundColor: '#FFFFFF',
+  borderRadius: 18,
+  overflow: 'hidden',   //  faz a faixa de cima respeitar a borda arredondada
+  marginBottom: 28,
+  paddingBottom: 16,
+  elevation: 3,
+},
+
 
   progressRow: {
     flexDirection: 'row',
@@ -115,26 +129,26 @@ export default StyleSheet.create({
   },
 
   progressLabel: {
-    fontSize: 15,
-    color: '#444',
+    fontSize: 16,
+    color: '#524b3b',
   },
 
   progressValue: {
     fontSize: 15,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ff751f',
   },
 
   progressBarBackground: {
     height: 8,
-    backgroundColor: '#FFE7D1',
+    backgroundColor: '#a5d2d3',
     borderRadius: 10,
     marginTop: 4,
   },
 
   progressBarFill: {
     height: 8,
-    backgroundColor: '#F97316',
+    backgroundColor: '#4e7875',
     borderRadius: 10,
   },
 });

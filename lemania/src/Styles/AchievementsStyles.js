@@ -26,7 +26,7 @@ export default StyleSheet.create({
 
   backgroundColor: '#FFFFFF',
   borderRadius: 16,
-  borderWidth: 3,
+  borderWidth: 1,
   borderColor: '#899b70',
   overflow: 'hidden',
 

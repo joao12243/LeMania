@@ -84,7 +84,7 @@ animal: {
     marginBottom: 25,
     justifyContent: 'center',
     alignItems: 'center',
-    borderWidth: 3,
+    borderWidth: 1,
     borderColor: '#899b70',
   },
 

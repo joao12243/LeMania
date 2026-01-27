@@ -37,13 +37,14 @@ export default StyleSheet.create({
     fontSize: 20,
     fontWeight: 'bold',
     marginBottom: 15,
-    color: '#333',
+    color: '#524b3b',
   },
 
   /* ⏳ Tempo */
   timeCard: {
     backgroundColor: '#ffffff',
     borderRadius: 18,
+    borderWidth: 1,
     marginBottom: 35,
     overflow: 'hidden',   
     elevation: 3,
@@ -89,6 +90,7 @@ timeContent: {
   card: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
+    borderWidth: 1,
     padding: 16,
     marginBottom: 10,
     flexDirection: 'row',

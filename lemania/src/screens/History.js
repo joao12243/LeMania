@@ -4,73 +4,94 @@ import {
   Text,
   Image,
   ScrollView,
+  ImageBackground,
 } from 'react-native';
 
 import styles from '../Styles/HistoryStyles';
 
 export default function History() {
-  const gamesHistory = [
-    {
-      id: 1,
-      name: 'Caça-Palavras',
-      level: 5,
-      image: 'https://cdn-icons-png.flaticon.com/512/2910/2910791.png',
-    },
-    {
-      id: 2,
-      name: 'Memória',
-      level: 3,
-      image: 'https://cdn-icons-png.flaticon.com/512/2910/2910768.png',
-    },
-    {
-      id: 3,
-      name: 'Quiz',
-      level: 4,
-      image: 'https://cdn-icons-png.flaticon.com/512/2910/2910783.png',
-    },
-  ];
 
+  
+  
   return (
-    <View style={{ flex: 1, backgroundColor: '#f7debfff' }}>
+    
+    <ImageBackground
+  source={require('../assets/Images/TelaPais.jpg')} //  caminho da imagem
+  style={{ flex: 1 }}
+  resizeMode="cover"
+>
     <ScrollView contentContainerStyle={styles.container}>
       
-      <Text style={styles.title}>Desempenho da Criança 📊</Text>
-
-      {/* TEMPO DE JOGO */}
-      <View style={styles.highlightCard}>
-        <Text style={styles.highlightTitle}>Tempo de jogo na semana</Text>
-        <Text style={styles.timeText}>3h e 40min</Text>
-        <Text style={styles.highlightSub}>Tempo equilibrado e saudável 👏</Text>
-      </View>
+      <Text style={styles.title}>Histórico</Text>
 
       {/* JOGOS */}
-      <Text style={styles.sectionTitle}>Jogos que mais contribuíram 🎮</Text>
 
-      {gamesHistory.map((game) => (
-        <View key={game.id} style={styles.gameCard}>
-          <Image source={{ uri: game.image }} style={styles.gameImage} />
+      <View style={styles.gameCard}>
+  
+  {/*  TÍTULO COM FUNDO COLORIDO */}
+  <View style={styles.gameHeader}>
+    <Text style={styles.gameTitle}>Jogos Jogados</Text>
+  </View>
 
-          <View style={{ flex: 1 }}>
-            <Text style={styles.gameName}>{game.name}</Text>
-            <Text style={styles.gameLevel}>Nível alcançado: {game.level}</Text>
+  {/*  CONTEÚDO COM SCROLL */}
+  <View style={styles.gameBody}>
+  <ScrollView
+  style={styles.gameScroll}
+  nestedScrollEnabled={true}   // 👈 ISSO AQUI RESOLVE
+  showsVerticalScrollIndicator={false}
+  contentContainerStyle={{ paddingBottom: 20 }}
+>
+    <Text style={styles.gameTitleSub}>Caça palavras</Text>
+    <Text style={styles.gameText}>
+      Nível alcançado: 5 {'\n'}
+      Horas jogadas: 13h
+    </Text>
 
-            <View style={styles.levelBarBackground}>
-              <View style={[styles.levelBarFill, { width: `${game.level * 15}%` }]} />
-            </View>
-          </View>
-        </View>
-      ))}
+    <Text style={styles.gameTitleSub}>Memória</Text>
+    <Text style={styles.gameText}>
+      Nível alcançado: 3 {'\n'}
+      Horas jogadas: 7h
+    </Text>
+
+    <Text style={styles.gameTitleSub}>História interativa</Text>
+    <Text style={styles.gameText}>
+      Nível alcançado: 3 {'\n'}
+      Horas jogadas: 7h
+    </Text>
+  </ScrollView>
+  </View>
+</View>
+
+      {/* TEMPO DE JOGO */}
+<View style={styles.highlightCard}>
+
+  {/*  CABEÇALHO */}
+  <View style={styles.gameHeader}>
+    <Text style={styles.highlightTitle}>Tempo de jogo na semana</Text>
+  </View>
+
+  {/* CONTEÚDO */}
+  <Text style={styles.timeText}>3h e 40min</Text>
+
+</View>
+      
 
       {/* APRENDIZADO */}
-      <View style={styles.card}>
-        <Text style={styles.sectionTitle}>Evolução de Aprendizado 📚</Text>
+<View style={styles.card}>
 
-        {renderProgress('Leitura', 75)}
-        {renderProgress('Escrita', 60)}
-      </View>
+  {/* CABEÇALHO */}
+  <View style={styles.gameHeader}>
+    <Text style={styles.sectionTitle}>Evolução de Aprendizado </Text>
+  </View>
 
+  {/* CONTEÚDO */}
+  {renderProgress('Leitura', 75)}
+  {renderProgress('Escrita', 60)}
+  {renderProgress('Arte', 65)}
+
+</View>
     </ScrollView>
-    </View>
+    </ImageBackground>
   );
 }
 
