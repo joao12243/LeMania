@@ -4,6 +4,7 @@ import {
   Text,
   TouchableOpacity,
   TextInput,
+  ImageBackground,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 
@@ -13,17 +14,27 @@ export default function Account() {
   const navigation = useNavigation();
 
   return (
+
+    <ImageBackground
+              source={require('../assets/Images/TelaConta.jpg')}
+              style={styles.background}
+              resizeMode="cover"
+            >
+
     <View style={styles.container}>
-      <Text style={styles.title}>Área dos Pais</Text>
-      <Text style={styles.subtitle}>
-        Acompanhe e incentive a leitura do seu filho
-      </Text>
+      <Text style={styles.title}></Text>
+      <Text style={styles.subtitle}></Text>
+      <Text style={styles.text}>Área exclusiva para os pais</Text>
+
+      {/* texto */}
+
+
 
       {/* INPUT EMAIL */}
       <TextInput
         style={styles.input}
-        placeholder="Email"
-        placeholderTextColor="#999"
+        placeholder="Digite seu Email"
+        placeholderTextColor="#524b3b"
         keyboardType="email-address"
         autoCapitalize="none"
       />
@@ -31,8 +42,8 @@ export default function Account() {
       {/* INPUT SENHA */}
       <TextInput
         style={styles.input}
-        placeholder="Senha"
-        placeholderTextColor="#999"
+        placeholder="Digite sua Senha"
+        placeholderTextColor="#524b3b"
         secureTextEntry
       />
 
@@ -52,6 +63,7 @@ export default function Account() {
         <Text style={styles.secondaryText}>Criar conta</Text>
       </TouchableOpacity>
     </View>
+    </ImageBackground>
   );
 }
 
