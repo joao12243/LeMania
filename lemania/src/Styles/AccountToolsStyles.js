@@ -3,8 +3,12 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f7debfff',
     padding: 20,
+    
+  },
+
+  background: {
+    flex: 1,
   },
 
    content: {
@@ -13,103 +17,80 @@ export default StyleSheet.create({
   },
 
   headerBox: {
-    marginBottom: 20,
+    marginBottom: 40,
     alignItems: 'center',   //  CENTRALIZADO
+    width: "100%",
   },
 
   header: {
-    fontSize: 26,
+    fontSize: 28,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ffffff',
     textAlign: 'center',
-    marginBottom: 6,
+    marginBottom: 20,
   },
 
-  headerSub: {
-    fontSize: 14,
-    color: '#555',
-    marginTop: 4,
-    textAlign: 'center',
-  },
 
   sectionTitle: {
-    fontSize: 16,
+    backgroundColor: '#a5d2d3',
+    textAlign: "center",
+    fontSize: 20,
     fontWeight: 'bold',
-    marginBottom: 10,
+    marginBottom: 15,
     color: '#333',
   },
 
   /* ⏳ Tempo */
   timeCard: {
-    backgroundColor: '#FFFFFF',
+    backgroundColor: '#ffffff',
     borderRadius: 18,
-    padding: 16,
-    marginBottom: 18,
+    marginBottom: 35,
+    overflow: 'hidden',   
     elevation: 3,
   },
+
+  timeHeader: {
+  backgroundColor: '#a5d2d3', // cor da parte de cima
+  paddingVertical: 12,
+  alignItems: 'center',
+},
+
+timeHeaderText: {
+  fontSize: 18,
+  fontWeight: 'bold',
+  color: '#524b3b',
+},
+
+timeContent: {
+  padding: 16,
+},
 
   timeValue: {
     fontSize: 14,
     marginBottom: 8,
-    color: '#4F46E5',
+    color: '#4e7875',
     fontWeight: 'bold',
   },
 
   progressBarBg: {
     height: 10,
-    backgroundColor: '#E5E7EB',
+    backgroundColor: '#a5d2d3',
     borderRadius: 20,
   },
 
   progressBarFill: {
     height: 10,
-    backgroundColor: '#22C55E',
+    backgroundColor: '#4e7875',
     borderRadius: 20,
   },
 
-    /*  Medalhas */
-  medalCard: {
-    backgroundColor: '#FFF7ED',
-    borderRadius: 18,
-    padding: 16,
-    marginBottom: 18,
-    borderLeftWidth: 5,
-    borderLeftColor: '#F97316',
-  },
-
-  medal: {
-    fontSize: 13,
-    marginBottom: 4,
-  },
-
-  /* 🚨 Segurança */
-  alertCard: {
-    backgroundColor: '#FFF7ED',
-    borderRadius: 18,
-    padding: 16,
-    marginBottom: 18,
-    borderLeftWidth: 5,
-    borderLeftColor: '#F97316',
-  },
-
-  alertText: {
-    fontSize: 13,
-    color: '#C2410C',
-    fontWeight: 'bold',
-  },
-
-  alertSub: {
-    fontSize: 12,
-    color: '#7C2D12',
-    marginTop: 4,
-  },
-
+  
   /* Cards navegação */
   card: {
     backgroundColor: '#FFFFFF',
     borderRadius: 16,
     padding: 16,
-    marginBottom: 12,
+    marginBottom: 10,
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'center',
@@ -122,23 +103,23 @@ export default StyleSheet.create({
     gap: 12,
   },
 
-  cardEmoji: { fontSize: 26 },
+  
 
   cardTitle: {
-    fontSize: 16,
+    fontSize: 18,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#524b3b',
   },
 
   cardSubtitle: {
     fontSize: 12,
-    color: '#666',
+    color: '#524b3b',
     maxWidth: 220,
   },
 
   arrow: {
-    fontSize: 22,
-    color: '#4F46E5',
+    fontSize: 30,
+    color: '#395845',
     fontWeight: 'bold',
   },
 });

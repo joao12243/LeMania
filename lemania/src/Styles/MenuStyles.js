@@ -18,7 +18,7 @@ export default StyleSheet.create({
     height: 40,
     alignSelf: 'center',
     borderRadius: 12,
-    backgroundColor: '#465b42',
+    backgroundColor: 'rgba(70, 91, 66, 0.85)',
     fontSize: 24,
     fontWeight: 'bold',
     color: '#ffffff',

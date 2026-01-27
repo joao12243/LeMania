@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, TouchableOpacity, ScrollView } from 'react-native';
+import { View, Text, TouchableOpacity, ScrollView, ImageBackground, } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import styles from '../Styles/AccountToolsStyles';
 
@@ -7,14 +7,21 @@ export default function AccountTools() {
   const navigation = useNavigation();
 
   const buttons = [
-    { title: 'Histórico', subtitle: 'Veja as atividades realizadas', screen: 'History', emoji: '📊' },
-    { title: 'Ideias', subtitle: 'Atividades para fazer juntos', screen: 'Ideas', emoji: '💡' },
-    { title: 'Conteúdo', subtitle: 'Conteúdos sobre educação infantil', screen: 'Study', emoji: '📚' },
-    { title: 'Configurações', subtitle: 'Controle de permissões e segurança', screen: 'Settings', emoji: '⚙️' },
+    { title: 'Histórico', subtitle: 'Histórico da criança', screen: 'History',},
+    { title: 'Ideias', subtitle: 'Atividades para fazer juntos', screen: 'Ideas',  },
+    { title: 'Conteúdo', subtitle: 'Conteúdos sobre educação infantil', screen: 'Study',},
+    { title: 'Configurações', subtitle: 'Controle de permissões e segurança', screen: 'Settings',},
   ];
 
   return (
-    <View style={{ flex: 1, backgroundColor: '#f7debfff' }}>
+
+    <ImageBackground
+      source={require('../assets/Images/TelaPais.jpg')}
+      style={styles.background}
+      resizeMode="cover"
+      >
+
+    <View style={{ flex: 1, }}>
     <ScrollView
   style={styles.container}
   contentContainerStyle={styles.content}
@@ -23,35 +30,30 @@ export default function AccountTools() {
 
       {/* 🟡 Cabeçalho */}
       <View style={styles.headerBox}>
-        <Text style={styles.header}>Painel dos Pais</Text>
-        <Text style={styles.headerSub}>Acompanhe o desenvolvimento da criança 💛</Text>
+        <Text style={styles.header}>Painel do Responsável</Text>
       </View>
 
       {/* ⏳ Tempo diário */}
-      <View style={styles.timeCard}>
-        <Text style={styles.sectionTitle}>Tempo de uso hoje</Text>
-        <Text style={styles.timeValue}>32 min / 1h permitida</Text>
-        <View style={styles.progressBarBg}>
-          <View style={[styles.progressBarFill, { width: '53%' }]} />
-        </View>
-      </View>
+<View style={styles.timeCard}>
 
-      
-      {/* 🏅 Medalhas */}
-      <View style={styles.medalCard}>
-        <Text style={styles.sectionTitle}>Conquistas Recentes</Text>
-        <Text style={styles.medal}>🏅 Leitor iniciante</Text>
-        <Text style={styles.medal}>🧩 Explorador de jogos</Text>
-        <Text style={styles.medal}>🎨 Criativo do dia</Text>
-      </View>
+  {/* 🔝 FAIXA DO TÍTULO */}
+  <View style={styles.timeHeader}>
+    <Text style={styles.timeHeaderText}>Tempo de uso hoje</Text>
+  </View>
 
-      {/* 🚨 Alerta */}
-      <View style={styles.alertCard}>
-        <Text style={styles.sectionTitle}>Segurança</Text>
-        <Text style={styles.alertText}>Objeto cortante bloqueado automaticamente</Text>
-        <Text style={styles.alertSub}>Restrição ativa para idade de 3–8 anos</Text>
-      </View>
+  {/* 📦 CONTEÚDO DO CARD */}
+  <View style={styles.timeContent}>
+    <Text style={styles.timeValue}>32 min / 1h permitida</Text>
 
+    <View style={styles.progressBarBg}>
+      <View style={[styles.progressBarFill, { width: '53%' }]} />
+    </View>
+  </View>
+
+</View>
+
+
+            
       {/* 🔧 Ferramentas */}
       {buttons.map((item, index) => (
         <TouchableOpacity
@@ -72,5 +74,6 @@ export default function AccountTools() {
 
     </ScrollView>
     </View>
+    </ImageBackground>
   );
 }
