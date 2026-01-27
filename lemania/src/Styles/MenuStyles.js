@@ -3,21 +3,33 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f7debfff',
+    
     padding: 16,
   },
 
+  background: {
+    flex: 1,
+  },
+
+ 
+
   title: {
+    width: '90%',
+    height: 40,
+    alignSelf: 'center',
+    borderRadius: 12,
+    backgroundColor: '#465b42',
     fontSize: 24,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ffffff',
     textAlign: 'center',
-    marginBottom: 6,
+    marginBottom: 20,
+    marginTop: 20,
   },
 
   subtitle: {
     fontSize: 14,
-    color: '#666',
+    color: '#524b3b',
     textAlign: 'center',
     marginBottom: 20,
   },
@@ -27,14 +39,14 @@ export default StyleSheet.create({
     borderRadius: 16,
     padding: 16,
     marginBottom: 16,
-    borderWidth: 1,
-    borderColor: '#FED7AA',
+    borderWidth: 2,
+    borderColor: '#899b70',
   },
 
   sectionTitle: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#524b3b',
     marginBottom: 12,
   },
 
@@ -47,13 +59,13 @@ export default StyleSheet.create({
 
   optionText: {
     fontSize: 15,
-    color: '#333',
+    color: '#524b3b',
     width: 220,
   },
 
   infoText: {
     fontSize: 14,
-    color: '#444',
+    color: '#524b3b',
     lineHeight: 22,
   },
 });

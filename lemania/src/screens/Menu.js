@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, Switch, ScrollView } from 'react-native';
+import { View, Text, StyleSheet, Switch, ScrollView, ImageBackground } from 'react-native';
 
 import styles from "../Styles/MenuStyles";
 
@@ -11,6 +11,13 @@ export default function Menu() {
   const [darkMode, setDarkMode] = useState(false);
 
   return (
+
+    <ImageBackground
+          source={require('../assets/Images/TelaMenu.jpg')}
+          style={styles.background}
+          resizeMode="cover"
+        >
+
     <ScrollView style={styles.container}>
       <Text style={styles.title}>Configurações</Text>
       
@@ -46,27 +53,21 @@ export default function Menu() {
       </View>
 
       {/* BLOCO: NOTIFICAÇÕES */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Notificações</Text>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Receber notificações</Text>
-          <Switch
-            value={notificationsEnabled}
-            onValueChange={setNotificationsEnabled}
-          />
-        </View>
-      </View>
+      
 
       {/* BLOCO: INFORMAÇÕES */}
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Sobre</Text>
         <Text style={styles.infoText}>
-          LeComigo v1.0{'\n'}
+          LeMania v1.0{'\n'}
           Aplicativo para incentivar a leitura infantil.
+          Desenvolvido por João A.{'\n'}
+          Design: Paula R.{'\n'}
+          Créditos: Gustavo F.
         </Text>
       </View>
     </ScrollView>
+    </ImageBackground>
   );
 }
 

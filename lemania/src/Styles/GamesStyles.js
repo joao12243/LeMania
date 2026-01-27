@@ -57,14 +57,14 @@ animal: {
   walletText: {
     fontSize: 14,
     fontWeight: 'bold',
-    color: '#444',
+    color: '#524b3b',
   },
 
   
   title: {
     fontSize: 22,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#524b3b',
     textAlign: 'center',
     marginBottom: 20,
   },
@@ -96,7 +96,7 @@ animal: {
   cardTitle: {
     fontSize: 14,
     fontWeight: 'bold',
-    color: '#444',
+    color: '#524b3b',
     textAlign: 'center',
   },
 
