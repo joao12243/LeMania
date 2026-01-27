@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { View, Text, TouchableOpacity, Alert } from 'react-native';
+import { View, Text, TouchableOpacity, Alert, ImageBackground } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import styles from '../Styles/GamesStyles';
 import { ParentalSettingsContext } from '../context/ParentalSettingsContext';
@@ -52,8 +52,15 @@ export default function Games() {
   }
 
   return (
+    <ImageBackground
+              source={require('../assets/Images/TelaJogos.jpg')}
+              style={styles.background}
+              resizeMode="cover"
+            >
+
     <View style={styles.container}>
-      <Text style={styles.title}>Escolha um jogo</Text>
+      <Text style={styles.title}></Text>
+      
       
       <View style={styles.grid}>
         {visibleGames.map((game) => (
@@ -66,5 +73,6 @@ export default function Games() {
         ))}
       </View>
     </View>
+    </ImageBackground>
   );
 }

@@ -1,99 +1,105 @@
 import { StyleSheet } from 'react-native';
 
 export default StyleSheet.create({
-  container: {
+  background: {
     flex: 1,
-    backgroundColor: '#f7debfff',
-    padding: 16,
   },
 
-  title: {
-    fontSize: 24,
-    fontWeight: 'bold',
-    color: '#F97316',
-    textAlign: 'center',
-    marginBottom: 6,
+  container: {
+  flex: 1,
+  justifyContent: 'center',   // 🔥 CENTRALIZA VERTICAL
+  alignItems: 'center',       // 🔥 CENTRALIZA HORIZONTAL
+},
+
+  overlay: {
+    flex: 1,
+    padding: 24,
   },
 
-  subtitle: {
-    fontSize: 14,
-    color: '#666',
-    textAlign: 'center',
-    marginBottom: 20,
-  },
-
+  /* CAIXA PRINCIPAL */
   section: {
-    backgroundColor: '#FFFFFF',
-    borderRadius: 16,
+   
+  width: '80%',
+  height: 220,
+
+  marginVertical: 8,   // espaço entre elas
+
+  backgroundColor: '#FFFFFF',
+  borderRadius: 16,
+  borderWidth: 3,
+  borderColor: '#899b70',
+  overflow: 'hidden',
+
+  },
+
+  /* ÁREA INTERNA QUE SEGURA TÍTULO + SCROLL */
+  sectionInner: {
+    flex: 1,
     padding: 16,
-    marginBottom: 16,
-    borderWidth: 1,
-    borderColor: '#FED7AA',
   },
 
   sectionTitle: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#F97316',
-    marginBottom: 12,
+    color: '#524b3b',
+    marginBottom: 8,
+  },
+
+  /* 🔥 ÁREA QUE VAI ROLAR */
+  scrollArea: {
+    flex: 1,                   // ocupa o resto da section
   },
 
   achievement: {
-    backgroundColor: '#FFF7ED',
+    backgroundColor: '#6e706c65',
     borderRadius: 12,
     padding: 12,
-    marginBottom: 10,
+    marginBottom: 12,
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
+
+  achievementContent: {
+    flex: 1,
+    flexWrap: 'wrap',          // 🔥 texto quebra linha corretamente
   },
 
   achievementTitle: {
     fontSize: 15,
     fontWeight: 'bold',
-    color: '#333',
+    color: '#524b3b',
   },
 
   achievementDesc: {
-    fontSize: 13,
-    color: '#666',
-    marginTop: 4,
+    fontSize: 12,
+    color: '#524b3b',
+    marginTop: 2,
   },
 
-  infoText: {
-    fontSize: 14,
-    color: '#444',
-    lineHeight: 22,
+  achievementStatus: {
+    marginTop: 6,
+    fontSize: 12,
+    fontWeight: 'bold',
+    color: '#555',
   },
 
-  achievementEmoji: {
-  fontSize: 32,
-  marginRight: 12,
-},
+  achievementCompleted: {
+    backgroundColor: '#899b70',
+    borderRadius: 12,
+    padding: 12,
+    marginBottom: 12,
+    flexDirection: 'row',
+    alignItems: 'center',
+  },
 
-achievementContent: {
-  flex: 1,
-},
+  progressBox: {
+    backgroundColor: '#F5F5F5',
+    padding: 12,
+    borderRadius: 10,
+  },
 
-achievementStatus: {
-  marginTop: 6,
-  fontSize: 12,
-  fontWeight: 'bold',
-  color: '#555',
-},
-
-achievementCompleted: {
-  borderLeftWidth: 4,
-  borderLeftColor: '#F97316',
-  backgroundColor: '#F0FFF4',
-},
-
-progressBox: {
-  backgroundColor: '#F5F5F5',
-  padding: 12,
-  borderRadius: 10,
-},
-
-progressText: {
-  fontSize: 14,
-  marginBottom: 6,
-},
-
+  progressText: {
+    fontSize: 12,
+    marginBottom: 6,
+  },
 });

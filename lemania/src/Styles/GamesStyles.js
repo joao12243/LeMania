@@ -3,16 +3,20 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f7debfff',
+    
     padding: 16,
   },
-  
+
+  background: {
+    flex: 1,
+  },
+
 
   animalCircle: {
   width: 70,
   height: 70,
   borderRadius: 35,
-  backgroundColor: '#FFF',
+  backgroundColor: '#899b70',
   justifyContent: 'center',
   alignItems: 'center',
   marginBottom: 8,
@@ -75,13 +79,13 @@ animal: {
   card: {
     width: '48%',
     height: 140,
-    backgroundColor: '#ffffff3f',
+    backgroundColor: '#adbb9a',
     borderRadius: 16,
-    marginBottom: 16,
+    marginBottom: 25,
     justifyContent: 'center',
     alignItems: 'center',
-    borderWidth: 1,
-    borderColor: '#fd8903',
+    borderWidth: 3,
+    borderColor: '#899b70',
   },
 
   emoji: {
