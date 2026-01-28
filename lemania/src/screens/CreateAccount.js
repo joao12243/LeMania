@@ -8,7 +8,12 @@ export default function CreateAccount() {
   const navigation = useNavigation();
   return (
 
-    
+    <ImageBackground
+                  source={require('../assets/Images/TelaConta.jpg')}
+                  style={styles.background}
+                  resizeMode="cover"
+                >
+
     <View style={styles.container}>
       <Text style={styles.title}>Criar Conta</Text>
 
@@ -23,6 +28,7 @@ export default function CreateAccount() {
         <Text style={styles.buttonText}>Criar conta</Text>
       </TouchableOpacity>
     </View>
+    </ImageBackground>
   );
 }
 

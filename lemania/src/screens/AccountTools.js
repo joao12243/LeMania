@@ -14,7 +14,7 @@ export default function AccountTools() {
   ];
 
   return (
-
+    
     <ImageBackground
       source={require('../assets/Images/TelaPais.jpg')}
       style={styles.background}
