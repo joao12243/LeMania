@@ -48,6 +48,8 @@ export default StyleSheet.create({
     marginBottom: 35,
     overflow: 'hidden',   
     elevation: 3,
+    borderWidth: 1,
+    borderColor: '#899b70',
   },
 
   timeHeader: {
@@ -97,6 +99,8 @@ timeContent: {
     justifyContent: 'space-between',
     alignItems: 'center',
     elevation: 2,
+    borderWidth: 1,
+    borderColor: '#899b70',
   },
 
   cardLeft: {

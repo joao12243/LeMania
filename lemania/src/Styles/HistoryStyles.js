@@ -38,7 +38,7 @@ export default StyleSheet.create({
   marginBottom: 18,
   paddingBottom: 14,
   elevation: 3,
-  
+  borderColor: '#899b70',
 },
 
 
@@ -68,6 +68,7 @@ export default StyleSheet.create({
   overflow: 'hidden', //  importante pro topo colorido encaixar
   marginBottom: 18,
   elevation: 3,
+  borderColor: '#899b70',
 },
 
 gameBody: {
@@ -116,10 +117,12 @@ gameText: {
   card: {
   backgroundColor: '#FFFFFF',
   borderRadius: 18,
+   borderWidth: 1,
   overflow: 'hidden',   //  faz a faixa de cima respeitar a borda arredondada
   marginBottom: 28,
   paddingBottom: 16,
   elevation: 3,
+  borderColor: '#899b70',
 },
 
 
