@@ -5,6 +5,7 @@ import {
   Switch,
   ScrollView,
   TouchableOpacity,
+  ImageBackground,
 } from 'react-native';
 import { TextInput } from 'react-native';
 
@@ -32,8 +33,15 @@ export default function Settings() {
   const difficulties = ['Fácil', 'Médio', 'Difícil'];
 
   return (
+
+    <ImageBackground
+          source={require('../assets/Images/TelaPais.jpg')}
+          style={styles.background}
+          resizeMode="cover"
+        >
+
     <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
-      <Text style={styles.title}>Configurações dos Pais</Text>
+      <Text style={styles.title}>Configurações</Text>
 
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Permissões</Text>
@@ -82,7 +90,7 @@ export default function Settings() {
         </View>
       </View>
 
-      <View style={styles.section}>
+     {/* <View style={styles.section}>
         <Text style={styles.sectionTitle}>Aprendizado</Text>
 
         <View style={styles.option}>
@@ -108,7 +116,8 @@ export default function Settings() {
           </TouchableOpacity>
         </View>
       </View>
-
+          */}
+          
       <View style={styles.section}>
         <Text style={styles.sectionTitle}>Idade da Criança</Text>
         <View style={styles.ageBox}>
@@ -116,5 +125,6 @@ export default function Settings() {
         </View>
       </View>
     </ScrollView>
+    </ImageBackground>
   );
 }

@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, TextInput, TouchableOpacity, StyleSheet } from 'react-native';
+import { View, Text, TextInput, TouchableOpacity, StyleSheet, ImageBackground, } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 
 import styles from '../Styles/CreateAccountStyles';
@@ -7,6 +7,8 @@ import styles from '../Styles/CreateAccountStyles';
 export default function CreateAccount() {
   const navigation = useNavigation();
   return (
+
+    
     <View style={styles.container}>
       <Text style={styles.title}>Criar Conta</Text>
 

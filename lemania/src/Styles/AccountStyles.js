@@ -29,6 +29,7 @@ export default StyleSheet.create({
   alignItems: 'center',
   marginBottom: 5,
   alignSelf: 'center',
+  borderColor: '#524b3b',
   },
 
   subtitle: {
@@ -48,7 +49,7 @@ export default StyleSheet.create({
     color: '#524b3b',
     marginBottom: 10,
     borderWidth: 1,
-    borderColor: '#FED7AA',
+    borderColor: '#524b3b',
   },
 
   primaryButton: {

@@ -40,7 +40,7 @@ export default StyleSheet.create({
     padding: 16,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: '#899b70',
+    borderColor: '#524b3b',
   },
 
   sectionTitle: {

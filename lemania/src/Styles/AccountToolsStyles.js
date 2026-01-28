@@ -49,7 +49,7 @@ export default StyleSheet.create({
     overflow: 'hidden',   
     elevation: 3,
     borderWidth: 1,
-    borderColor: '#899b70',
+    borderColor: '#524b3b',
   },
 
   timeHeader: {
@@ -100,7 +100,7 @@ timeContent: {
     alignItems: 'center',
     elevation: 2,
     borderWidth: 1,
-    borderColor: '#899b70',
+    borderColor: '#524b3b',
   },
 
   cardLeft: {

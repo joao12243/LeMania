@@ -39,7 +39,7 @@ export default StyleSheet.create({
   overflow: 'hidden', //  importante pro topo colorido encaixar
   marginBottom: 18,
   elevation: 3,
-  borderColor: '#899b70',
+  borderColor: '#524b3b',
   },
 
   cardTitle: {

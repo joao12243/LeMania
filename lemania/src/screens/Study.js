@@ -8,6 +8,7 @@ import {
   Linking,
   Modal,
   Pressable,
+  ImageBackground,
 } from 'react-native';
 
 import styles from "../Styles/StudyStyles";
@@ -49,11 +50,16 @@ export default function Study() {
   }
 
   return (
+
+    <ImageBackground
+          source={require('../assets/Images/TelaPais.jpg')}
+          style={styles.background}
+          resizeMode="cover"
+        >
+
     <ScrollView style={styles.container}>
-      <Text style={styles.title}>Conteúdos para os Pais</Text>
-      <Text style={styles.subtitle}>
-        Vídeos e materiais para apoiar o desenvolvimento das crianças
-      </Text>
+      <Text style={styles.title}>Conhecimentos</Text>
+      
 
       {/* LISTA DE CARDS */}
       {videos.map((video) => (
@@ -107,8 +113,9 @@ export default function Study() {
         </View>
       </Modal>
     </ScrollView>
+    </ImageBackground>
   );
 }
 
 
-  
+

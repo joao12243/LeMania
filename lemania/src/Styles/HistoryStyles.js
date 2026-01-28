@@ -38,7 +38,7 @@ export default StyleSheet.create({
   marginBottom: 18,
   paddingBottom: 14,
   elevation: 3,
-  borderColor: '#899b70',
+  borderColor: '#524b3b',
 },
 
 
@@ -68,7 +68,7 @@ export default StyleSheet.create({
   overflow: 'hidden', //  importante pro topo colorido encaixar
   marginBottom: 18,
   elevation: 3,
-  borderColor: '#899b70',
+  borderColor: '#524b3b',
 },
 
 gameBody: {
@@ -122,7 +122,7 @@ gameText: {
   marginBottom: 28,
   paddingBottom: 16,
   elevation: 3,
-  borderColor: '#899b70',
+  borderColor: '#524b3b',
 },
 
 

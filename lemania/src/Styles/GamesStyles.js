@@ -41,7 +41,7 @@ animal: {
     paddingHorizontal: 16,
     marginBottom: 16,
     borderWidth: 1,
-    borderColor: '#FED7AA',
+    borderColor: '#524b3b',
   },
 
   walletItem: {
@@ -85,7 +85,7 @@ animal: {
     justifyContent: 'center',
     alignItems: 'center',
     borderWidth: 1,
-    borderColor: '#899b70',
+    borderColor: '#524b3b',
   },
 
   emoji: {
