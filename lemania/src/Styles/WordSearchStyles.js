@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#f7debfff',
+    backgroundColor: '#465b42',
     padding: 16,
     alignItems: 'center',
   },
@@ -11,7 +11,7 @@ export default StyleSheet.create({
   title: {
     fontSize: 24,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ffffff',
     marginBottom: 16,
   },
 
@@ -24,12 +24,12 @@ export default StyleSheet.create({
     marginHorizontal: 10,
     fontSize: 16,
     fontWeight: 'bold',
-    color: '#444',
+    color: '#ffffff',
   },
 
   wordFound: {
     textDecorationLine: 'line-through',
-    color: '#16a34a',
+    color: '#a5d2d3',
   },
 
   grid: {
@@ -37,7 +37,7 @@ export default StyleSheet.create({
     padding: 10,
     borderRadius: 16,
     borderWidth: 1,
-    borderColor: '#FED7AA',
+    borderColor: '#524b3b',
   },
 
   row: {
@@ -57,35 +57,35 @@ export default StyleSheet.create({
   letter: {
     fontSize: 22,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#524b3b',
   },
 
   resetBtn: {
     marginTop: 20,
-    backgroundColor: '#F97316',
+    backgroundColor: '#a5d2d3',
     paddingVertical: 10,
     paddingHorizontal: 24,
     borderRadius: 12,
   },
 
   resetText: {
-    color: '#fff',
+    color: '#524b3b',
     fontWeight: 'bold',
   },
 
   cellFound: {
-  backgroundColor: '#FDE68A',
-  borderColor: '#F59E0B',
+  backgroundColor: '#a5d2d3',
+  borderColor: '#a5d2d3',
 },
 
 letterFound: {
-  color: '#92400E',
+  color: '#a5d2d3',
   fontWeight: 'bold',
 },
 
 wordFound: {
   textDecorationLine: 'line-through',
-  color: '#22C55E',
+  color: '#a5d2d3',
 },
 
 selectionBox: {
@@ -100,29 +100,29 @@ selectionBox: {
 
 selectionLabel: {
   fontSize: 13,
-  color: '#777',
+  color: '#524b3b',
 },
 
 selectionWord: {
   fontSize: 22,
   fontWeight: 'bold',
-  color: '#F97316',
+  color: '#524b3b',
   marginTop: 4,
 },
 
 cellFound: {
-  backgroundColor: '#FDE68A',
+  backgroundColor: '#465b42',
   borderColor: '#F59E0B',
 },
 
 letterFound: {
-  color: '#92400E',
+  color: '#a5d2d3',
   fontWeight: 'bold',
 },
 
 wordFound: {
   textDecorationLine: 'line-through',
-  color: '#22C55E',
+  color: '#a5d2d3',
 },
 
 });
