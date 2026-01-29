@@ -125,4 +125,11 @@ wordFound: {
   color: '#a5d2d3',
 },
 
+timer: {
+  fontSize: 18,
+  marginBottom: 10,
+  color: '#a5d2d3', 
+  fontWeight: 'bold',
+},
+
 });

@@ -4,15 +4,15 @@ export default StyleSheet.create({
   container: {
     flexGrow: 1,
     padding: 24,
-    backgroundColor: '#F7DEBF',
+    backgroundColor: '#465b42',
     justifyContent: 'center',
   },
 
-  /* 🔹 TÍTULO PRINCIPAL */
+  /* TÍTULO PRINCIPAL */
   title: {
     fontSize: 26,
     fontWeight: 'bold',
-    color: '#F97316',
+    color: '#ffffff',
     textAlign: 'center',
     marginBottom: 20,
   },
@@ -21,7 +21,7 @@ export default StyleSheet.create({
   text: {
     fontSize: 18,
     lineHeight: 26,
-    color: '#333',
+    color: '#ffffff',
     textAlign: 'center',
     marginBottom: 16,
   },
@@ -30,7 +30,7 @@ export default StyleSheet.create({
   endTitle: {
     fontSize: 24,
     fontWeight: 'bold',
-    color: '#16A34A',
+    color: '#a5d2d3',
     textAlign: 'center',
     marginBottom: 12,
   },
@@ -46,7 +46,7 @@ export default StyleSheet.create({
 
   /* 🔹 BOTÕES DE ESCOLHA */
   choiceButton: {
-    backgroundColor: '#FB923C',
+    backgroundColor: '#a5d2d3',
     paddingVertical: 14,
     paddingHorizontal: 20,
     borderRadius: 16,
@@ -55,7 +55,7 @@ export default StyleSheet.create({
   },
 
   choiceText: {
-    color: '#FFFFFF',
+    color: '#000000',
     fontSize: 16,
     fontWeight: 'bold',
     textAlign: 'center',
