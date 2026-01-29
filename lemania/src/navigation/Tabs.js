@@ -13,7 +13,7 @@ const Tab = createMaterialTopTabNavigator();
 export default function Tabs() {
   return (
     <Tab.Navigator
-    initialRouteName="Jogos"
+      initialRouteName="Jogos"
       screenOptions={{
         swipeEnabled: false,
         tabBarActiveTintColor: '#f1b926',
@@ -26,7 +26,7 @@ export default function Tabs() {
       <Tab.Screen name="Conta" component={Account} />
       <Tab.Screen name="Jogos" component={Games} />
       <Tab.Screen name="Conquista" component={Achievements} />
-      <Tab.Screen name="Menu" component= {Menu} />
+      <Tab.Screen name="Menu" component={Menu} />
     </Tab.Navigator>
   );
 }

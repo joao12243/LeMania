@@ -20,16 +20,13 @@ const styles = StyleSheet.create({
     position: 'absolute',
     bottom: 20,
     right: 20,
-
     backgroundColor: '#FB923C',
     width: 50,
     height: 50,
     borderRadius: 25,
-
     justifyContent: 'center',
     alignItems: 'center',
-
-    elevation: 6, // sombra no Android
+    elevation: 6, 
   },
 
   text: {

@@ -15,12 +15,12 @@ export default function InteractiveStory() {
 
       <Text style={styles.title}>A Aventura do Livro Mágico</Text>
 
-      {/* ================= INÍCIO ================= */}
+      {/* INÍCIO */}
       {scene === 'start' && (
         <>
           <Text style={styles.text}>
             Em uma tarde chuvosa, você encontra um livro antigo coberto de símbolos
-            brilhantes. Ao tocá-lo, o mundo ao seu redor desaparece. 
+            brilhantes. Ao tocá-lo, o mundo ao seu redor desaparece.
           </Text>
 
           <Text style={styles.text}>
@@ -42,7 +42,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= LIVRO ================= */}
+      {/* LIVRO */}
       {scene === 'book' && (
         <>
           <Text style={styles.text}>
@@ -60,7 +60,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= FLORESTA ================= */}
+      {/* FLORESTA */}
       {scene === 'forest' && (
         <>
           <Text style={styles.text}>
@@ -82,7 +82,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= DRAGÃO ================= */}
+      {/* DRAGÃO */}
       {scene === 'dragon_help' && (
         <>
           <Text style={styles.text}>
@@ -95,7 +95,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= CAMINHO ESCURO ================= */}
+      {/* CAMINHO ESCURO */}
       {scene === 'dark_path' && (
         <>
           <Text style={styles.text}>
@@ -112,7 +112,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= LAGO ================= */}
+      {/* LAGO */}
       {scene === 'lake' && (
         <>
           <Text style={styles.text}>
@@ -129,7 +129,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= VILA ================= */}
+      {/* VILA */}
       {scene === 'village' && (
         <>
           <Text style={styles.text}>
@@ -150,7 +150,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= BIBLIOTECA ================= */}
+      {/* BIBLIOTECA */}
       {scene === 'library' && (
         <>
           <Text style={styles.text}>
@@ -163,7 +163,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= TAVERNA ================= */}
+      {/*  TAVERNA */}
       {scene === 'tavern' && (
         <>
           <Text style={styles.text}>
@@ -176,7 +176,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= SÁBIO ================= */}
+      {/*  SÁBIO  */}
       {scene === 'wizard' && (
         <>
           <Text style={styles.text}>
@@ -189,7 +189,7 @@ export default function InteractiveStory() {
         </>
       )}
 
-      {/* ================= FINAIS ================= */}
+      {/*  FINAIS */}
       {scene === 'dragon_end' && (
         <>
           <Text style={styles.endTitle}> Final Heroico</Text>

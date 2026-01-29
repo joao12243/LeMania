@@ -29,7 +29,7 @@ export function ParentalSettingsProvider({ children }) {
     }
   }, [dailyLimit]);
 
-  // ⏱ CONTADOR GLOBAL
+  // CONTADOR GLOBAL
   useEffect(() => {
     if (!timerRunning) return;
     if (remainingSeconds <= 0) {
@@ -46,7 +46,7 @@ export function ParentalSettingsProvider({ children }) {
     return () => clearInterval(timer);
   }, [timerRunning, remainingSeconds]);
 
-  // 🌙 RESET AUTOMÁTICO A CADA 24H
+  // RESET AUTOMÁTICO A CADA 24H
   useEffect(() => {
     const resetTimer = setInterval(() => {
       setBlockedToday(false);

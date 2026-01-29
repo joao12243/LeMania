@@ -11,86 +11,84 @@ import styles from '../Styles/HistoryStyles';
 
 export default function History() {
 
-  
-  
   return (
-    
+
     <ImageBackground
-  source={require('../assets/Images/TelaPais.jpg')} //  caminho da imagem
-  style={{ flex: 1 }}
-  resizeMode="cover"
->
-    <ScrollView contentContainerStyle={styles.container}>
-      
-      <Text style={styles.title}>Histórico</Text>
+      source={require('../assets/Images/TelaPais.jpg')} //  caminho da imagem
+      style={{ flex: 1 }}
+      resizeMode="cover"
+    >
+      <ScrollView contentContainerStyle={styles.container}>
 
-      {/* JOGOS */}
+        <Text style={styles.title}>Histórico</Text>
 
-      <View style={styles.gameCard}>
-  
-  {/*  TÍTULO COM FUNDO COLORIDO */}
-  <View style={styles.gameHeader}>
-    <Text style={styles.gameTitle}>Jogos Jogados</Text>
-  </View>
+        {/* JOGOS */}
 
-  {/*  CONTEÚDO COM SCROLL */}
-  <View style={styles.gameBody}>
-  <ScrollView
-  style={styles.gameScroll}
-  nestedScrollEnabled={true}   // 👈 ISSO AQUI RESOLVE
-  showsVerticalScrollIndicator={false}
-  contentContainerStyle={{ paddingBottom: 20 }}
->
-    <Text style={styles.gameTitleSub}>Caça palavras</Text>
-    <Text style={styles.gameText}>
-      Nível alcançado: 5 {'\n'}
-      Horas jogadas: 13h
-    </Text>
+        <View style={styles.gameCard}>
 
-    <Text style={styles.gameTitleSub}>Memória</Text>
-    <Text style={styles.gameText}>
-      Nível alcançado: 3 {'\n'}
-      Horas jogadas: 7h
-    </Text>
+          {/*  TÍTULO COM FUNDO COLORIDO */}
+          <View style={styles.gameHeader}>
+            <Text style={styles.gameTitle}>Jogos Jogados</Text>
+          </View>
 
-    <Text style={styles.gameTitleSub}>História interativa</Text>
-    <Text style={styles.gameText}>
-      Nível alcançado: 3 {'\n'}
-      Horas jogadas: 7h
-    </Text>
-  </ScrollView>
-  </View>
-</View>
+          {/*  CONTEÚDO COM SCROLL */}
+          <View style={styles.gameBody}>
+            <ScrollView
+              style={styles.gameScroll}
+              nestedScrollEnabled={true}   
+              showsVerticalScrollIndicator={false}
+              contentContainerStyle={{ paddingBottom: 20 }}
+            >
+              <Text style={styles.gameTitleSub}>Caça palavras</Text>
+              <Text style={styles.gameText}>
+                Nível alcançado: 5 {'\n'}
+                Horas jogadas: 13h
+              </Text>
 
-      {/* TEMPO DE JOGO */}
-<View style={styles.highlightCard}>
+              <Text style={styles.gameTitleSub}>Memória</Text>
+              <Text style={styles.gameText}>
+                Nível alcançado: 3 {'\n'}
+                Horas jogadas: 7h
+              </Text>
 
-  {/*  CABEÇALHO */}
-  <View style={styles.gameHeader}>
-    <Text style={styles.highlightTitle}>Tempo de jogo na semana</Text>
-  </View>
+              <Text style={styles.gameTitleSub}>História interativa</Text>
+              <Text style={styles.gameText}>
+                Nível alcançado: 3 {'\n'}
+                Horas jogadas: 7h
+              </Text>
+            </ScrollView>
+          </View>
+        </View>
 
-  {/* CONTEÚDO */}
-  <Text style={styles.timeText}>3h e 40min</Text>
+        {/* TEMPO DE JOGO */}
+        <View style={styles.highlightCard}>
 
-</View>
-      
+          {/*  CABEÇALHO */}
+          <View style={styles.gameHeader}>
+            <Text style={styles.highlightTitle}>Tempo de jogo na semana</Text>
+          </View>
 
-      {/* APRENDIZADO */}
-<View style={styles.card}>
+          {/* CONTEÚDO */}
+          <Text style={styles.timeText}>3h e 40min</Text>
 
-  {/* CABEÇALHO */}
-  <View style={styles.gameHeader}>
-    <Text style={styles.sectionTitle}>Evolução de Aprendizado </Text>
-  </View>
+        </View>
 
-  {/* CONTEÚDO */}
-  {renderProgress('Leitura', 75)}
-  {renderProgress('Escrita', 60)}
-  {renderProgress('Arte', 65)}
 
-</View>
-    </ScrollView>
+        {/* APRENDIZADO */}
+        <View style={styles.card}>
+
+          {/* CABEÇALHO */}
+          <View style={styles.gameHeader}>
+            <Text style={styles.sectionTitle}>Evolução de Aprendizado </Text>
+          </View>
+
+          {/* CONTEÚDO */}
+          {renderProgress('Leitura', 75)}
+          {renderProgress('Escrita', 60)}
+          {renderProgress('Arte', 65)}
+
+        </View>
+      </ScrollView>
     </ImageBackground>
   );
 }

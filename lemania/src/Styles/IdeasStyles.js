@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-        padding: 16,
+    padding: 16,
   },
 
   background: {
@@ -33,13 +33,13 @@ export default StyleSheet.create({
   },
 
   card: {
-  backgroundColor: '#FFFFFF',
-  borderRadius: 18,
-  borderWidth: 1,
-  overflow: 'hidden', //  importante pro topo colorido encaixar
-  marginBottom: 18,
-  elevation: 3,
-  borderColor: '#524b3b',
+    backgroundColor: '#FFFFFF',
+    borderRadius: 18,
+    borderWidth: 1,
+    overflow: 'hidden', 
+    marginBottom: 18,
+    elevation: 3,
+    borderColor: '#524b3b',
   },
 
   cardTitle: {
@@ -56,28 +56,28 @@ export default StyleSheet.create({
   },
 
   ideasHeader: {
-  backgroundColor: '#a5d2d3',
-  paddingVertical: 1,
-  alignItems: 'center',
-  borderTopLeftRadius: 18,
-  borderTopRightRadius: 18,
+    backgroundColor: '#a5d2d3',
+    paddingVertical: 1,
+    alignItems: 'center',
+    borderTopLeftRadius: 18,
+    borderTopRightRadius: 18,
   },
 
   ideasBody: {
-  maxHeight: 200,
-  paddingHorizontal: 14,
-  paddingTop: 20,
+    maxHeight: 200,
+    paddingHorizontal: 14,
+    paddingTop: 20,
   },
 
   divider: {
-  height: 2,
-  backgroundColor: '#a5d2d3', // cor suave
-  marginVertical: 15,
-  marginHorizontal: -14,
-},
+    height: 2,
+    backgroundColor: '#a5d2d3', 
+    marginVertical: 15,
+    marginHorizontal: -14,
+  },
 
-ideasScroll: {
-  maxHeight: 200
-},
+  ideasScroll: {
+    maxHeight: 200
+  },
 
 });

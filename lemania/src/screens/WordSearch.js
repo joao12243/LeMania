@@ -11,8 +11,8 @@ import { ParentalSettingsContext } from '../context/ParentalSettingsContext';
 
 /* Banco de palavras */
 const WORD_BANK = [
-  'CASA','BOLA','LIVRO','ESCOLA','AMIGO','SOL','LUA','FLOR',
-  'GATO','SAPO','PEIXE','MAR','ARVORE','CARRO','TREM'
+  'CASA', 'BOLA', 'LIVRO', 'ESCOLA', 'AMIGO', 'SOL', 'LUA', 'FLOR',
+  'GATO', 'SAPO', 'PEIXE', 'MAR', 'ARVORE', 'CARRO', 'TREM'
 ];
 
 /* Palavras do dia */
@@ -98,14 +98,14 @@ export default function WordSearch() {
 
   const scaleAnim = useRef(new Animated.Value(1)).current;
 
-  /* ▶️ Inicia cronômetro global */
+  /* Inicia cronômetro global */
   useEffect(() => {
     if (!blockedToday) {
       setTimerRunning(true);
     }
   }, []);
 
-  /* 🔒 Bloqueio definitivo */
+  /* Bloqueio definitivo */
   useEffect(() => {
     if (blockedToday) {
       setGameLocked(true);

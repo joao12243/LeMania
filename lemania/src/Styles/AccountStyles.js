@@ -2,10 +2,10 @@ import { StyleSheet } from 'react-native';
 
 export default StyleSheet.create({
   container: {
-  flex: 1,
-  justifyContent: 'flex-end', // parte de baixo
-  paddingBottom: 100,
-  paddingHorizontal: 20,
+    flex: 1,
+    justifyContent: 'flex-end', // parte de baixo
+    paddingBottom: 100,
+    paddingHorizontal: 20,
   },
 
   background: {
@@ -19,17 +19,17 @@ export default StyleSheet.create({
   },
 
   text: {
-  color: "#ff3131",
-  alignSelf: 'flex-end',
-  backgroundColor: '#b4b4b4',
-  height: 20,
-  paddingHorizontal: 20, 
-  borderRadius: 19,
-  justifyContent: 'center',
-  alignItems: 'center',
-  marginBottom: 5,
-  alignSelf: 'center',
-  borderColor: '#524b3b',
+    color: "#ff3131",
+    alignSelf: 'flex-end',
+    backgroundColor: '#b4b4b4',
+    height: 20,
+    paddingHorizontal: 20,
+    borderRadius: 19,
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 5,
+    alignSelf: 'center',
+    borderColor: '#524b3b',
   },
 
   subtitle: {
@@ -54,7 +54,7 @@ export default StyleSheet.create({
 
   primaryButton: {
     alignSelf: 'center',
-    width: '70%', 
+    width: '70%',
     backgroundColor: '#465b42',
     height: 40,
     borderRadius: 19,
@@ -78,7 +78,7 @@ export default StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 16,
-    
+
   },
   secondaryText: {
     color: '#fff',

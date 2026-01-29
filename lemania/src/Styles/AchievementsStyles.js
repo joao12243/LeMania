@@ -6,10 +6,10 @@ export default StyleSheet.create({
   },
 
   container: {
-  flex: 1,
-  justifyContent: 'center',   // 🔥 CENTRALIZA VERTICAL
-  alignItems: 'center',       // 🔥 CENTRALIZA HORIZONTAL
-},
+    flex: 1,
+    justifyContent: 'center',   // CENTRALIZA VERTICAL
+    alignItems: 'center',       // CENTRALIZA HORIZONTAL
+  },
 
   overlay: {
     flex: 1,
@@ -18,21 +18,17 @@ export default StyleSheet.create({
 
   /* CAIXA PRINCIPAL */
   section: {
-   
-  width: '80%',
-  height: 220,
-
-  marginVertical: 8,   // espaço entre elas
-
-  backgroundColor: '#FFFFFF',
-  borderRadius: 16,
-  borderWidth: 1,
-  borderColor: '#524b3b',
-  overflow: 'hidden',
+    width: '80%',
+    height: 220,
+    marginVertical: 8,   // espaço entre elas
+    backgroundColor: '#FFFFFF',
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: '#524b3b',
+    overflow: 'hidden',
 
   },
 
-  /* ÁREA INTERNA QUE SEGURA TÍTULO + SCROLL */
   sectionInner: {
     flex: 1,
     padding: 16,
@@ -45,9 +41,9 @@ export default StyleSheet.create({
     marginBottom: 8,
   },
 
-  /* 🔥 ÁREA QUE VAI ROLAR */
+  /* ÁREA QUE VAI ROLAR */
   scrollArea: {
-    flex: 1,                   // ocupa o resto da section
+    flex: 1,                   
   },
 
   achievement: {
@@ -61,7 +57,7 @@ export default StyleSheet.create({
 
   achievementContent: {
     flex: 1,
-    flexWrap: 'wrap',          // 🔥 texto quebra linha corretamente
+    flexWrap: 'wrap',          // texto quebra linha corretamente
   },
 
   achievementTitle: {

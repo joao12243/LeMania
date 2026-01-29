@@ -4,14 +4,14 @@ export default StyleSheet.create({
   container: {
     flex: 1,
     padding: 20,
-    
+
   },
 
   background: {
     flex: 1,
   },
 
-   content: {
+  content: {
     padding: 20,
     paddingBottom: 40, // garante que o último botão fique clicável
   },
@@ -40,33 +40,33 @@ export default StyleSheet.create({
     color: '#524b3b',
   },
 
-  /* ⏳ Tempo */
+  /* Tempo */
   timeCard: {
     backgroundColor: '#ffffff',
     borderRadius: 18,
     borderWidth: 1,
     marginBottom: 35,
-    overflow: 'hidden',   
+    overflow: 'hidden',
     elevation: 3,
     borderWidth: 1,
     borderColor: '#524b3b',
   },
 
   timeHeader: {
-  backgroundColor: '#a5d2d3', // cor da parte de cima
-  paddingVertical: 12,
-  alignItems: 'center',
-},
+    backgroundColor: '#a5d2d3', // cor da parte de cima
+    paddingVertical: 12,
+    alignItems: 'center',
+  },
 
-timeHeaderText: {
-  fontSize: 18,
-  fontWeight: 'bold',
-  color: '#524b3b',
-},
+  timeHeaderText: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#524b3b',
+  },
 
-timeContent: {
-  padding: 16,
-},
+  timeContent: {
+    padding: 16,
+  },
 
   timeValue: {
     fontSize: 14,
@@ -87,7 +87,7 @@ timeContent: {
     borderRadius: 20,
   },
 
-  
+
   /* Cards navegação */
   card: {
     backgroundColor: '#FFFFFF',
@@ -109,7 +109,7 @@ timeContent: {
     gap: 12,
   },
 
-  
+
 
   cardTitle: {
     fontSize: 18,

@@ -53,26 +53,25 @@ export default function Games() {
 
   return (
     <ImageBackground
-              source={require('../assets/Images/TelaJogos.jpg')}
-              style={styles.background}
-              resizeMode="cover"
-            >
+      source={require('../assets/Images/TelaJogos.jpg')}
+      style={styles.background}
+      resizeMode="cover"
+    >
 
-    <View style={styles.container}>
-      <Text style={styles.title}></Text>
-      
-      
-      <View style={styles.grid}>
-        {visibleGames.map((game) => (
-          <TouchableOpacity key={game.id} style={styles.card} onPress={() => handleGamePress(game)}>
-            <View style={styles.animalCircle}>
-              <Text style={styles.animal}>{game.animal}</Text>
-            </View>
-            <Text style={styles.cardTitle}>{game.title}</Text>
-          </TouchableOpacity>
-        ))}
+      <View style={styles.container}>
+        <Text style={styles.title}></Text>
+
+        <View style={styles.grid}>
+          {visibleGames.map((game) => (
+            <TouchableOpacity key={game.id} style={styles.card} onPress={() => handleGamePress(game)}>
+              <View style={styles.animalCircle}>
+                <Text style={styles.animal}>{game.animal}</Text>
+              </View>
+              <Text style={styles.cardTitle}>{game.title}</Text>
+            </TouchableOpacity>
+          ))}
+        </View>
       </View>
-    </View>
     </ImageBackground>
   );
 }

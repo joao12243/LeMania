@@ -52,67 +52,67 @@ export default function Study() {
   return (
 
     <ImageBackground
-          source={require('../assets/Images/TelaPais.jpg')}
-          style={styles.background}
-          resizeMode="cover"
+      source={require('../assets/Images/TelaPais.jpg')}
+      style={styles.background}
+      resizeMode="cover"
+    >
+
+      <ScrollView style={styles.container}>
+        <Text style={styles.title}>Conhecimentos</Text>
+
+
+        {/* LISTA DE CARDS */}
+        {videos.map((video) => (
+          <TouchableOpacity
+            key={video.id}
+            style={styles.card}
+            onPress={() => openModal(video)}
+          >
+            <View>
+              <Text style={styles.cardTitle}>{video.title}</Text>
+              <Text style={styles.cardDescription}>{video.description}</Text>
+            </View>
+
+            <Text style={styles.arrow}>›</Text>
+          </TouchableOpacity>
+        ))}
+
+        {/* MODAL / POP-UP */}
+        <Modal
+          visible={modalVisible}
+          transparent
+          animationType="fade"
+          onRequestClose={() => setModalVisible(false)}
         >
-
-    <ScrollView style={styles.container}>
-      <Text style={styles.title}>Conhecimentos</Text>
-      
-
-      {/* LISTA DE CARDS */}
-      {videos.map((video) => (
-        <TouchableOpacity
-          key={video.id}
-          style={styles.card}
-          onPress={() => openModal(video)}
-        >
-          <View>
-            <Text style={styles.cardTitle}>{video.title}</Text>
-            <Text style={styles.cardDescription}>{video.description}</Text>
-          </View>
-
-          <Text style={styles.arrow}>›</Text>
-        </TouchableOpacity>
-      ))}
-
-      {/* MODAL / POP-UP */}
-      <Modal
-        visible={modalVisible}
-        transparent
-        animationType="fade"
-        onRequestClose={() => setModalVisible(false)}
-      >
-        <View style={styles.modalBackground}>
-          <View style={styles.modalBox}>
-            <Text style={styles.modalTitle}>
-              {selectedVideo?.title}
-            </Text>
-
-            <Text style={styles.modalDescription}>
-              {selectedVideo?.description}
-            </Text>
-
-            <TouchableOpacity
-              style={styles.videoButton}
-              onPress={openVideo}
-            >
-              <Text style={styles.videoButtonText}>
-                Assistir vídeo ▶
+          <View style={styles.modalBackground}>
+            <View style={styles.modalBox}>
+              <Text style={styles.modalTitle}>
+                {selectedVideo?.title}
               </Text>
-            </TouchableOpacity>
 
-            <Pressable
-              style={styles.closeButton}
-              onPress={() => setModalVisible(false)}
-            >
-              <Text style={styles.closeText}>Fechar</Text>
-            </Pressable>
+              <Text style={styles.modalDescription}>
+                {selectedVideo?.description}
+              </Text>
+
+              <TouchableOpacity
+                style={styles.videoButton}
+                onPress={openVideo}
+              >
+                <Text style={styles.videoButtonText}>
+                  Assistir vídeo ▶
+                </Text>
+              </TouchableOpacity>
+
+              <Pressable
+                style={styles.closeButton}
+                onPress={() => setModalVisible(false)}
+              >
+                <Text style={styles.closeText}>Fechar</Text>
+              </Pressable>
+            </View>
           </View>
-        </View>
-      </Modal>
-    </ScrollView>
+        </Modal>
+      </ScrollView>
     </ImageBackground>
   );
 }

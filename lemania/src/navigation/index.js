@@ -6,8 +6,8 @@ import Home from '../screens/Home';
 import Tabs from './Tabs';
 import WordSearch from '../screens/WordSearch';
 import CreateAccount from '../screens/CreateAccount';
-import AccountTools from '../screens/AccountTools' ;
-import History from '../screens/History' ;
+import AccountTools from '../screens/AccountTools';
+import History from '../screens/History';
 import Ideas from '../screens/Ideas';
 import Study from '../screens/Study';
 import Settings from '../screens/Settings';
@@ -25,7 +25,7 @@ export default function Routes() {
         <Stack.Screen name="Tabs" component={Tabs} />
         <Stack.Screen name="WordSearch" component={WordSearch} />
         <Stack.Screen name="CreateAccount" component={CreateAccount} />
-        <Stack.Screen name="AccountTools" component={AccountTools} /> 
+        <Stack.Screen name="AccountTools" component={AccountTools} />
         <Stack.Screen name="History" component={History} />
         <Stack.Screen name="Ideas" component={Ideas} />
         <Stack.Screen name="Study" component={Study} />

@@ -13,60 +13,58 @@ export default function Menu() {
   return (
 
     <ImageBackground
-          source={require('../assets/Images/TelaMenu.jpg')}
-          style={styles.background}
-          resizeMode="cover"
-        >
+      source={require('../assets/Images/TelaMenu.jpg')}
+      style={styles.background}
+      resizeMode="cover"
+    >
 
-    <ScrollView style={styles.container}>
-      <Text style={styles.title}>Configurações</Text>
-      
+      <ScrollView style={styles.container}>
+        <Text style={styles.title}>Configurações</Text>
 
-      {/* BLOCO: ÁUDIO */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Áudio</Text>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Som de efeitos</Text>
-          <Switch value={soundEnabled} onValueChange={setSoundEnabled} />
+        {/* ÁUDIO */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Áudio</Text>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Som de efeitos</Text>
+            <Switch value={soundEnabled} onValueChange={setSoundEnabled} />
+          </View>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Música de fundo</Text>
+            <Switch value={musicEnabled} onValueChange={setMusicEnabled} />
+          </View>
         </View>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Música de fundo</Text>
-          <Switch value={musicEnabled} onValueChange={setMusicEnabled} />
+        {/* VISUAL */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Visual</Text>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Gráficos em alta qualidade</Text>
+            <Switch value={highGraphics} onValueChange={setHighGraphics} />
+          </View>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Modo escuro</Text>
+            <Switch value={darkMode} onValueChange={setDarkMode} />
+          </View>
         </View>
-      </View>
 
-      {/* BLOCO: VISUAL */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Visual</Text>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Gráficos em alta qualidade</Text>
-          <Switch value={highGraphics} onValueChange={setHighGraphics} />
+        
+        {/* INFORMAÇÕES */}
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Sobre</Text>
+          <Text style={styles.infoText}>
+            LeMania v1.0{'\n'}
+            Aplicativo para incentivar a leitura infantil.
+            Desenvolvido por João A.{'\n'}
+            Design: Paula R.{'\n'}
+            Créditos: Gustavo F.
+          </Text>
         </View>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Modo escuro</Text>
-          <Switch value={darkMode} onValueChange={setDarkMode} />
-        </View>
-      </View>
-
-      {/* BLOCO: NOTIFICAÇÕES */}
-      
-
-      {/* BLOCO: INFORMAÇÕES */}
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Sobre</Text>
-        <Text style={styles.infoText}>
-          LeMania v1.0{'\n'}
-          Aplicativo para incentivar a leitura infantil.
-          Desenvolvido por João A.{'\n'}
-          Design: Paula R.{'\n'}
-          Créditos: Gustavo F.
-        </Text>
-      </View>
-    </ScrollView>
+      </ScrollView>
     </ImageBackground>
   );
 }

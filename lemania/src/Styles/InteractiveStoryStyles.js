@@ -17,7 +17,7 @@ export default StyleSheet.create({
     marginBottom: 20,
   },
 
-  /* 🔹 TEXTO DA HISTÓRIA */
+  /* TEXTO DA HISTÓRIA */
   text: {
     fontSize: 18,
     lineHeight: 26,
@@ -26,7 +26,7 @@ export default StyleSheet.create({
     marginBottom: 16,
   },
 
-  /* 🔹 TEXTO DE FINAL */
+  /* TEXTO DE FINAL */
   endTitle: {
     fontSize: 24,
     fontWeight: 'bold',
@@ -35,7 +35,7 @@ export default StyleSheet.create({
     marginBottom: 12,
   },
 
-  /* 🔹 TEXTO DE RECOMPENSA */
+  /* TEXTO DE RECOMPENSA */
   reward: {
     fontSize: 18,
     fontWeight: 'bold',
@@ -44,7 +44,7 @@ export default StyleSheet.create({
     marginVertical: 12,
   },
 
-  /* 🔹 BOTÕES DE ESCOLHA */
+  /* BOTÕES DE ESCOLHA */
   choiceButton: {
     backgroundColor: '#a5d2d3',
     paddingVertical: 14,

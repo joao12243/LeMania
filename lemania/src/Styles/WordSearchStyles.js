@@ -74,62 +74,62 @@ export default StyleSheet.create({
   },
 
   cellFound: {
-  backgroundColor: '#a5d2d3',
-  borderColor: '#a5d2d3',
-},
+    backgroundColor: '#a5d2d3',
+    borderColor: '#a5d2d3',
+  },
 
-letterFound: {
-  color: '#a5d2d3',
-  fontWeight: 'bold',
-},
+  letterFound: {
+    color: '#a5d2d3',
+    fontWeight: 'bold',
+  },
 
-wordFound: {
-  textDecorationLine: 'line-through',
-  color: '#a5d2d3',
-},
+  wordFound: {
+    textDecorationLine: 'line-through',
+    color: '#a5d2d3',
+  },
 
-selectionBox: {
-  backgroundColor: '#FFF7ED',
-  borderRadius: 12,
-  padding: 12,
-  marginBottom: 12,
-  alignItems: 'center',
-  borderWidth: 1,
-  borderColor: '#FED7AA',
-},
+  selectionBox: {
+    backgroundColor: '#FFF7ED',
+    borderRadius: 12,
+    padding: 12,
+    marginBottom: 12,
+    alignItems: 'center',
+    borderWidth: 1,
+    borderColor: '#FED7AA',
+  },
 
-selectionLabel: {
-  fontSize: 13,
-  color: '#524b3b',
-},
+  selectionLabel: {
+    fontSize: 13,
+    color: '#524b3b',
+  },
 
-selectionWord: {
-  fontSize: 22,
-  fontWeight: 'bold',
-  color: '#524b3b',
-  marginTop: 4,
-},
+  selectionWord: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: '#524b3b',
+    marginTop: 4,
+  },
 
-cellFound: {
-  backgroundColor: '#465b42',
-  borderColor: '#F59E0B',
-},
+  cellFound: {
+    backgroundColor: '#465b42',
+    borderColor: '#F59E0B',
+  },
 
-letterFound: {
-  color: '#a5d2d3',
-  fontWeight: 'bold',
-},
+  letterFound: {
+    color: '#a5d2d3',
+    fontWeight: 'bold',
+  },
 
-wordFound: {
-  textDecorationLine: 'line-through',
-  color: '#a5d2d3',
-},
+  wordFound: {
+    textDecorationLine: 'line-through',
+    color: '#a5d2d3',
+  },
 
-timer: {
-  fontSize: 18,
-  marginBottom: 10,
-  color: '#a5d2d3', 
-  fontWeight: 'bold',
-},
+  timer: {
+    fontSize: 18,
+    marginBottom: 10,
+    color: '#a5d2d3',
+    fontWeight: 'bold',
+  },
 
 });

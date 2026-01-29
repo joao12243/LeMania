@@ -35,62 +35,62 @@ export default function Settings() {
   return (
 
     <ImageBackground
-          source={require('../assets/Images/TelaPais.jpg')}
-          style={styles.background}
-          resizeMode="cover"
-        >
+      source={require('../assets/Images/TelaPais.jpg')}
+      style={styles.background}
+      resizeMode="cover"
+    >
 
-    <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
-      <Text style={styles.title}>Configurações</Text>
+      <ScrollView style={styles.container} showsVerticalScrollIndicator={false}>
+        <Text style={styles.title}>Configurações</Text>
 
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Permissões</Text>
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Permissões</Text>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Permitir jogos</Text>
-          <Switch value={allowGames} onValueChange={setAllowGames} />
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Permitir jogos</Text>
+            <Switch value={allowGames} onValueChange={setAllowGames} />
+          </View>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Objetos cortantes</Text>
+            <Switch value={allowSharpObjects} onValueChange={setAllowSharpObjects} />
+          </View>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Modo Educacional</Text>
+            <Switch value={educationalMode} onValueChange={setEducationalMode} />
+          </View>
         </View>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Objetos cortantes</Text>
-          <Switch value={allowSharpObjects} onValueChange={setAllowSharpObjects} />
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Tempo de Uso</Text>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Limite diário (minutos)</Text>
+
+            <TextInput
+              style={styles.input}
+              keyboardType="numeric"
+              value={String(dailyLimit)}
+              onChangeText={(text) => {
+                const value = parseInt(text) || 0;
+                setDailyLimit(value);
+
+                //  AO MUDAR O LIMITE, LIBERA OS JOGOS DE NOVO
+                setTimeUsedToday(0);
+                setBlockedToday(false);
+              }}
+              placeholder="Ex: 60"
+            />
+          </View>
+
+          <View style={styles.option}>
+            <Text style={styles.optionText}>Modo Hora de Dormir</Text>
+            <Switch value={bedtimeMode} onValueChange={setBedtimeMode} />
+          </View>
         </View>
 
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Modo Educacional</Text>
-          <Switch value={educationalMode} onValueChange={setEducationalMode} />
-        </View>
-      </View>
-
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Tempo de Uso</Text>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Limite diário (minutos)</Text>
-
-          <TextInput
-            style={styles.input}
-            keyboardType="numeric"
-            value={String(dailyLimit)}
-            onChangeText={(text) => {
-              const value = parseInt(text) || 0;
-              setDailyLimit(value);
-
-              //  AO MUDAR O LIMITE, LIBERA OS JOGOS DE NOVO
-              setTimeUsedToday(0);
-              setBlockedToday(false);
-            }}
-            placeholder="Ex: 60"
-          />
-        </View>
-
-        <View style={styles.option}>
-          <Text style={styles.optionText}>Modo Hora de Dormir</Text>
-          <Switch value={bedtimeMode} onValueChange={setBedtimeMode} />
-        </View>
-      </View>
-
-     {/* <View style={styles.section}>
+        {/* <View style={styles.section}>
         <Text style={styles.sectionTitle}>Aprendizado</Text>
 
         <View style={styles.option}>
@@ -117,14 +117,14 @@ export default function Settings() {
         </View>
       </View>
           */}
-          
-      <View style={styles.section}>
-        <Text style={styles.sectionTitle}>Idade da Criança</Text>
-        <View style={styles.ageBox}>
-          <Text style={styles.ageValue}>{ageRestriction} anos</Text>
+
+        <View style={styles.section}>
+          <Text style={styles.sectionTitle}>Idade da Criança</Text>
+          <View style={styles.ageBox}>
+            <Text style={styles.ageValue}>{ageRestriction} anos</Text>
+          </View>
         </View>
-      </View>
-    </ScrollView>
+      </ScrollView>
     </ImageBackground>
   );
 }

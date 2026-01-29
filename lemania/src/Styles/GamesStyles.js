@@ -3,7 +3,7 @@ import { StyleSheet } from 'react-native';
 export default StyleSheet.create({
   container: {
     flex: 1,
-    
+
     padding: 16,
   },
 
@@ -13,22 +13,22 @@ export default StyleSheet.create({
 
 
   animalCircle: {
-  width: 70,
-  height: 70,
-  borderRadius: 35,
-  backgroundColor: '#899b70',
-  justifyContent: 'center',
-  alignItems: 'center',
-  marginBottom: 8,
-  elevation: 4,
-  shadowColor: '#000',
-  shadowOpacity: 0.15,
-  shadowRadius: 4,
-},
+    width: 70,
+    height: 70,
+    borderRadius: 35,
+    backgroundColor: '#899b70',
+    justifyContent: 'center',
+    alignItems: 'center',
+    marginBottom: 8,
+    elevation: 4,
+    shadowColor: '#000',
+    shadowOpacity: 0.15,
+    shadowRadius: 4,
+  },
 
-animal: {
-  fontSize: 38,
-},
+  animal: {
+    fontSize: 38,
+  },
 
   /* BARRA DE MOEDAS */
 
@@ -60,7 +60,7 @@ animal: {
     color: '#524b3b',
   },
 
-  
+
   title: {
     fontSize: 22,
     fontWeight: 'bold',
@@ -69,7 +69,7 @@ animal: {
     marginBottom: 20,
   },
 
- 
+
   grid: {
     flexDirection: 'row',
     flexWrap: 'wrap',
@@ -101,9 +101,9 @@ animal: {
   },
 
   timeLeft: {
-  textAlign: 'center',
-  marginBottom: 10,
-  fontWeight: 'bold',
-  color: '#F97316',
-},
+    textAlign: 'center',
+    marginBottom: 10,
+    fontWeight: 'bold',
+    color: '#F97316',
+  },
 });
