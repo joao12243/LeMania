@@ -18,7 +18,7 @@ export default function CardboardFun() {
   return (
     <ScrollView contentContainerStyle={styles.container}>
 
-      <Text style={styles.title}>📦 Diversão com Papelão</Text>
+      <Text style={styles.title}>Diversão com Papelão</Text>
 
       <Text style={styles.description}>
         Sabia que caixas de papelão podem virar brinquedos incríveis?
@@ -28,7 +28,7 @@ export default function CardboardFun() {
 
       {/* CARD DO VÍDEO */}
       <View style={styles.card}>
-        <Text style={styles.cardTitle}>🎨 Brincando com Papelão</Text>
+        <Text style={styles.cardTitle}> Brincando com Papelão</Text>
 
         <Text style={styles.cardText}>
           Assista ao vídeo e descubra ideias criativas para transformar
